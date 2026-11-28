@@ -6,7 +6,6 @@
   "ATL@MIN",
   "BAL@HOU",
   "CAR@TB",
-  "DEN@PIT",
   "LV@CLE",
   "NE@LAC",
   "NO@CIN",
@@ -28,14 +27,20 @@
    "kind": "live_vs_final",
    "entries": [],
    "note": "no live numbers were recorded for CHI@DET, KC@BUF, PHI@DAL"
+  },
+  {
+   "at": "2026-11-28T17:31:19.726Z",
+   "kind": "live_vs_final",
+   "entries": [],
+   "note": "no live numbers were recorded for DEN@PIT"
   }
  ],
- "updatedAt": "2026-11-27T18:56:56.916Z",
+ "updatedAt": "2026-11-28T17:31:19.726Z",
  "final": {
   "season": 2026,
   "week": 12,
   "source": "final",
-  "computedAt": "2026-11-27T18:56:56.916Z",
+  "computedAt": "2026-11-28T17:31:19.726Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -48,6 +53,16 @@
     "awayScore": 39,
     "status": "final",
     "gameDate": "2026-11-26"
+   },
+   {
+    "gameKey": "DEN@PIT",
+    "sourceGameId": "2026_12_DEN_PIT",
+    "home": "PIT",
+    "away": "DEN",
+    "homeScore": 27,
+    "awayScore": 5,
+    "status": "final",
+    "gameDate": "2026-11-27"
    },
    {
     "gameKey": "GB@LAR",
@@ -374,6 +389,287 @@
       40
      ],
      "extraPoints": 4
+    }
+   },
+   "nflverse:00-0037228": {
+    "key": "nflverse:00-0037228",
+    "name": "Jaylen Warren",
+    "position": "RB",
+    "team": "PIT",
+    "gameKey": "DEN@PIT",
+    "points": 2.5,
+    "stats": {
+     "rushYds": 46,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0034771": {
+    "key": "nflverse:00-0034771",
+    "name": "Mason Rudolph",
+    "position": "QB",
+    "team": "PIT",
+    "gameKey": "DEN@PIT",
+    "points": 8,
+    "stats": {
+     "passYds": 142,
+     "passTdLengths": [
+      22
+     ]
+    }
+   },
+   "nflverse:00-0035640": {
+    "key": "nflverse:00-0035640",
+    "name": "DK Metcalf",
+    "position": "WR",
+    "team": "PIT",
+    "gameKey": "DEN@PIT",
+    "points": 8.5,
+    "stats": {
+     "recYds": 36,
+     "receptions": 3,
+     "recTdLengths": [
+      22
+     ]
+    }
+   },
+   "nflverse:00-0036139": {
+    "key": "nflverse:00-0036139",
+    "name": "Rico Dowdle",
+    "position": "RB",
+    "team": "PIT",
+    "gameKey": "DEN@PIT",
+    "points": 4.5,
+    "stats": {
+     "rushYds": 71,
+     "recYds": 3,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041496": {
+    "key": "nflverse:00-0041496",
+    "name": "Jonah Coleman",
+    "position": "RB",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 8,
+    "stats": {
+     "rushYds": 26,
+     "recYds": 46,
+     "receptions": 8
+    }
+   },
+   "nflverse:00-0039732": {
+    "key": "nflverse:00-0039732",
+    "name": "Bo Nix",
+    "position": "QB",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 1,
+    "stats": {
+     "passYds": 169,
+     "rushYds": 7,
+     "interceptionsThrown": 2
+    }
+   },
+   "nflverse:00-0036613": {
+    "key": "nflverse:00-0036613",
+    "name": "Jaylen Waddle",
+    "position": "WR",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 4.5,
+    "stats": {
+     "recYds": 53,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0033881": {
+    "key": "nflverse:00-0033881",
+    "name": "Evan Engram",
+    "position": "TE",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0041489": {
+    "key": "nflverse:00-0041489",
+    "name": "Germie Bernard",
+    "position": "WR",
+    "team": "PIT",
+    "gameKey": "DEN@PIT",
+    "points": 2.5,
+    "stats": {
+     "recYds": 58,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040134": {
+    "key": "nflverse:00-0040134",
+    "name": "Pat Bryant",
+    "position": "WR",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 3,
+    "stats": {
+     "recYds": 42,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0037085": {
+    "key": "nflverse:00-0037085",
+    "name": "Tyler Badie",
+    "position": "RB",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 0,
+    "stats": {
+     "rushYds": 11
+    }
+   },
+   "nflverse:00-0038783": {
+    "key": "nflverse:00-0038783",
+    "name": "Nate Adkins",
+    "position": "TE",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 2,
+    "stats": {
+     "recYds": 6,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036422": {
+    "key": "nflverse:00-0036422",
+    "name": "Adam Trautman",
+    "position": "TE",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 3,
+    "stats": {
+     "recYds": 17,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0034348": {
+    "key": "nflverse:00-0034348",
+    "name": "Courtland Sutton",
+    "position": "WR",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 0.5,
+    "stats": {
+     "recYds": 4,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036727": {
+    "key": "nflverse:00-0036727",
+    "name": "Adam Prentice",
+    "position": "RB",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 0,
+    "stats": {
+     "rushYds": 4
+    }
+   },
+   "nflverse:00-0038976": {
+    "key": "nflverse:00-0038976",
+    "name": "Marvin Mims Jr.",
+    "position": "WR",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 0,
+    "stats": {
+     "rushYds": -2
+    }
+   },
+   "nflverse:00-0036252": {
+    "key": "nflverse:00-0036252",
+    "name": "Michael Pittman",
+    "position": "WR",
+    "team": "PIT",
+    "gameKey": "DEN@PIT",
+    "points": 0.5,
+    "stats": {
+     "recYds": 7,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039868": {
+    "key": "nflverse:00-0039868",
+    "name": "Troy Franklin",
+    "position": "WR",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 0.5,
+    "stats": {
+     "recYds": 1,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039739": {
+    "key": "nflverse:00-0039739",
+    "name": "Roman Wilson",
+    "position": "WR",
+    "team": "PIT",
+    "gameKey": "DEN@PIT",
+    "points": 1.5,
+    "stats": {
+     "recYds": 37,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036894": {
+    "key": "nflverse:00-0036894",
+    "name": "Pat Freiermuth",
+    "position": "TE",
+    "team": "PIT",
+    "gameKey": "DEN@PIT",
+    "points": 2,
+    "stats": {
+     "recYds": 1,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039703": {
+    "key": "nflverse:00-0039703",
+    "name": "Cody Schrader",
+    "position": "RB",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 2,
+    "stats": {
+     "rushYds": 27
+    }
+   },
+   "nflverse:00-0031136": {
+    "key": "nflverse:00-0031136",
+    "name": "Chris Boswell",
+    "position": "K",
+    "team": "PIT",
+    "gameKey": "DEN@PIT",
+    "points": 11,
+    "stats": {
+     "extraPoints": 3,
+     "fgMadeLengths": [
+      47,
+      33
+     ]
+    }
+   },
+   "nflverse:00-0032569": {
+    "key": "nflverse:00-0032569",
+    "name": "Wil Lutz",
+    "position": "K",
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 4.4,
+    "stats": {
+     "fgMadeLengths": [
+      44
+     ]
     }
    },
    "nflverse:00-0036264": {
@@ -1179,6 +1475,36 @@
      "rushYdsAllowed": 246,
      "sacks": 1,
      "interceptions": 1
+    }
+   },
+   "PIT": {
+    "team": "PIT",
+    "gameKey": "DEN@PIT",
+    "points": 41,
+    "stats": {
+     "opponentPoints": 5,
+     "offensiveTdsAllowed": 0,
+     "passYdsAllowed": 132,
+     "rushYdsAllowed": 73,
+     "sacks": 3,
+     "interceptions": 2,
+     "fumbleRecoveries": 1,
+     "defFumbleRecoveryTds": 1,
+     "intReturnTds": 1
+    }
+   },
+   "DEN": {
+    "team": "DEN",
+    "gameKey": "DEN@PIT",
+    "points": 11,
+    "stats": {
+     "opponentPoints": 27,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 130,
+     "rushYdsAllowed": 117,
+     "sacks": 1,
+     "fumbleRecoveries": 1,
+     "safeties": 1
     }
    },
    "LAR": {
