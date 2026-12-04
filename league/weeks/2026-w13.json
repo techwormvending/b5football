@@ -1,0 +1,349 @@
+{
+ "season": 2026,
+ "week": 13,
+ "status": "live",
+ "missingGames": [
+  "BUF@NE",
+  "CAR@MIN",
+  "CIN@CLE",
+  "DAL@SEA",
+  "DET@ATL",
+  "GB@NO",
+  "HOU@PIT",
+  "JAX@CHI",
+  "LAC@TB",
+  "MIA@DEN",
+  "PHI@ARI",
+  "SF@NYG",
+  "WAS@TEN"
+ ],
+ "diffLog": [
+  {
+   "at": "2026-12-04T17:55:50.812Z",
+   "kind": "live_vs_final",
+   "entries": [],
+   "note": "no live numbers were recorded for KC@LAR"
+  }
+ ],
+ "updatedAt": "2026-12-04T17:55:50.812Z",
+ "final": {
+  "season": 2026,
+  "week": 13,
+  "source": "final",
+  "computedAt": "2026-12-04T17:55:50.812Z",
+  "delayed": false,
+  "errors": [],
+  "games": [
+   {
+    "gameKey": "KC@LAR",
+    "sourceGameId": "2026_13_KC_LA",
+    "home": "LAR",
+    "away": "KC",
+    "homeScore": 10,
+    "awayScore": 17,
+    "status": "final",
+    "gameDate": "2026-12-03"
+   }
+  ],
+  "players": {
+   "nflverse:00-0033873": {
+    "key": "nflverse:00-0033873",
+    "name": "Patrick Mahomes",
+    "position": "QB",
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 9,
+    "stats": {
+     "passYds": 315,
+     "rushYds": 26,
+     "interceptionsThrown": 2,
+     "twoPtPasses": 1
+    }
+   },
+   "nflverse:00-0038134": {
+    "key": "nflverse:00-0038134",
+    "name": "Kenneth Walker III",
+    "position": "RB",
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 15.5,
+    "stats": {
+     "rushYds": 60,
+     "recYds": 40,
+     "receptions": 3,
+     "rushTdLengths": [
+      5
+     ]
+    }
+   },
+   "nflverse:00-0040890": {
+    "key": "nflverse:00-0040890",
+    "name": "Cyrus Allen",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 1,
+    "stats": {
+     "recYds": 15,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039894": {
+    "key": "nflverse:00-0039894",
+    "name": "Xavier Worthy",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 3.5,
+    "stats": {
+     "recYds": 55,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0030506": {
+    "key": "nflverse:00-0030506",
+    "name": "Travis Kelce",
+    "position": "TE",
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 6,
+    "stats": {
+     "recYds": 14,
+     "receptions": 3,
+     "twoPtReceptions": 1
+    }
+   },
+   "nflverse:00-0039738": {
+    "key": "nflverse:00-0039738",
+    "name": "Blake Corum",
+    "position": "RB",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 9,
+    "stats": {
+     "rushYds": 107,
+     "recYds": 3,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0026498": {
+    "key": "nflverse:00-0026498",
+    "name": "Matthew Stafford",
+    "position": "QB",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 8,
+    "stats": {
+     "passYds": 126,
+     "rushYds": 12,
+     "passTdLengths": [
+      16
+     ]
+    }
+   },
+   "nflverse:00-0036244": {
+    "key": "nflverse:00-0036244",
+    "name": "Colby Parkinson",
+    "position": "TE",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 6,
+    "stats": {
+     "recYds": 29,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0036849": {
+    "key": "nflverse:00-0036849",
+    "name": "Tutu Atwell",
+    "position": "WR",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 0.5,
+    "stats": {
+     "recYds": 11,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041510": {
+    "key": "nflverse:00-0041510",
+    "name": "Max Klare",
+    "position": "TE",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 9,
+    "stats": {
+     "recYds": 16,
+     "receptions": 1,
+     "recTdLengths": [
+      16
+     ]
+    }
+   },
+   "nflverse:00-0039067": {
+    "key": "nflverse:00-0039067",
+    "name": "Rashee Rice",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 4,
+    "stats": {
+     "recYds": 52,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0041399": {
+    "key": "nflverse:00-0041399",
+    "name": "CJ Daniels",
+    "position": "WR",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0037840": {
+    "key": "nflverse:00-0037840",
+    "name": "Kyren Williams",
+    "position": "RB",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 14,
+     "recYds": 1,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038359": {
+    "key": "nflverse:00-0038359",
+    "name": "Xavier Smith",
+    "position": "WR",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 0,
+    "stats": {
+     "rushYds": 3
+    }
+   },
+   "nflverse:00-0041013": {
+    "key": "nflverse:00-0041013",
+    "name": "Emmett Johnson",
+    "position": "RB",
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 3.5,
+    "stats": {
+     "rushYds": -2,
+     "recYds": 32,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0038997": {
+    "key": "nflverse:00-0038997",
+    "name": "Josh Downs",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 8,
+    "stats": {
+     "recYds": 86,
+     "receptions": 8
+    }
+   },
+   "nflverse:00-0040590": {
+    "key": "nflverse:00-0040590",
+    "name": "Konata Mumpfield",
+    "position": "WR",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 2.5,
+    "stats": {
+     "recYds": 33,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0036637": {
+    "key": "nflverse:00-0036637",
+    "name": "Noah Gray",
+    "position": "TE",
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 3,
+    "stats": {
+     "recYds": 21,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0033110": {
+    "key": "nflverse:00-0033110",
+    "name": "Tyler Higbee",
+    "position": "TE",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 4,
+    "stats": {
+     "recYds": 33,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0029597": {
+    "key": "nflverse:00-0029597",
+    "name": "Justin Tucker",
+    "position": "K",
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 11.5,
+    "stats": {
+     "fgMadeLengths": [
+      49,
+      34,
+      32
+     ]
+    }
+   },
+   "nflverse:00-0029822": {
+    "key": "nflverse:00-0029822",
+    "name": "Brandon McManus",
+    "position": "K",
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 4,
+    "stats": {
+     "extraPoints": 1,
+     "fgMadeLengths": [
+      22
+     ]
+    }
+   }
+  },
+  "defenses": {
+   "LAR": {
+    "team": "LAR",
+    "gameKey": "KC@LAR",
+    "points": 10,
+    "stats": {
+     "opponentPoints": 17,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 315,
+     "rushYdsAllowed": 84,
+     "interceptions": 2
+    }
+   },
+   "KC": {
+    "team": "KC",
+    "gameKey": "KC@LAR",
+    "points": 9,
+    "stats": {
+     "opponentPoints": 10,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 102,
+     "rushYdsAllowed": 136,
+     "sacks": 3
+    }
+   }
+  },
+  "unmatched": [],
+  "warnings": []
+ },
+ "autoFinalizeAt": "2026-12-09T04:00:00.000Z"
+}
