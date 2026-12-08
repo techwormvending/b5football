@@ -1,10 +1,8 @@
 {
  "season": 2026,
  "week": 13,
- "status": "live",
- "missingGames": [
-  "DAL@SEA"
- ],
+ "status": "pending_review",
+ "missingGames": [],
  "diffLog": [
   {
    "at": "2026-12-04T17:55:50.812Z",
@@ -17,14 +15,20 @@
    "kind": "live_vs_final",
    "entries": [],
    "note": "no live numbers were recorded for BUF@NE, CAR@MIN, CIN@CLE, DET@ATL, GB@NO, HOU@PIT, JAX@CHI, LAC@TB, MIA@DEN, PHI@ARI, SF@NYG, WAS@TEN"
+  },
+  {
+   "at": "2026-12-08T21:21:17.458Z",
+   "kind": "live_vs_final",
+   "entries": [],
+   "note": "no live numbers were recorded for DAL@SEA"
   }
  ],
- "updatedAt": "2026-12-07T22:50:24.928Z",
+ "updatedAt": "2026-12-08T21:21:17.458Z",
  "final": {
   "season": 2026,
   "week": 13,
   "source": "final",
-  "computedAt": "2026-12-07T22:50:24.928Z",
+  "computedAt": "2026-12-08T21:21:17.458Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -57,6 +61,16 @@
     "awayScore": 10,
     "status": "final",
     "gameDate": "2026-12-06"
+   },
+   {
+    "gameKey": "DAL@SEA",
+    "sourceGameId": "2026_13_DAL_SEA",
+    "home": "SEA",
+    "away": "DAL",
+    "homeScore": 36,
+    "awayScore": 10,
+    "status": "final",
+    "gameDate": "2026-12-07"
    },
    {
     "gameKey": "DET@ATL",
@@ -1018,6 +1032,278 @@
      "extraPoints": 1,
      "fgMadeLengths": [
       19
+     ]
+    }
+   },
+   "nflverse:00-0036997": {
+    "key": "nflverse:00-0036997",
+    "name": "Javonte Williams",
+    "position": "RB",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 3.5,
+    "stats": {
+     "rushYds": 32,
+     "recYds": 14,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0033077": {
+    "key": "nflverse:00-0033077",
+    "name": "Dak Prescott",
+    "position": "QB",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 13,
+    "stats": {
+     "passYds": 193,
+     "rushYds": 21,
+     "interceptionsThrown": 2,
+     "passTdLengths": [
+      67
+     ]
+    }
+   },
+   "nflverse:00-0036358": {
+    "key": "nflverse:00-0036358",
+    "name": "CeeDee Lamb",
+    "position": "WR",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 16.5,
+    "stats": {
+     "recYds": 99,
+     "receptions": 5,
+     "recTdLengths": [
+      67
+     ]
+    }
+   },
+   "nflverse:00-0039165": {
+    "key": "nflverse:00-0039165",
+    "name": "Zach Charbonnet",
+    "position": "RB",
+    "team": "SEA",
+    "gameKey": "DAL@SEA",
+    "points": 23,
+    "stats": {
+     "rushYds": 111,
+     "recYds": 14,
+     "receptions": 2,
+     "rushTdLengths": [
+      2,
+      2
+     ]
+    }
+   },
+   "nflverse:00-0034869": {
+    "key": "nflverse:00-0034869",
+    "name": "Sam Darnold",
+    "position": "QB",
+    "team": "SEA",
+    "gameKey": "DAL@SEA",
+    "points": 2,
+    "stats": {
+     "passYds": 137,
+     "rushYds": 8
+    }
+   },
+   "nflverse:00-0038543": {
+    "key": "nflverse:00-0038543",
+    "name": "Jaxon Smith-Njigba",
+    "position": "WR",
+    "team": "SEA",
+    "gameKey": "DAL@SEA",
+    "points": 2,
+    "stats": {
+     "recYds": 32,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0037745": {
+    "key": "nflverse:00-0037745",
+    "name": "Velus Jones Jr.",
+    "position": "RB",
+    "team": "SEA",
+    "gameKey": "DAL@SEA",
+    "points": 0.5,
+    "stats": {
+     "recYds": 8,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039530": {
+    "key": "nflverse:00-0039530",
+    "name": "Brevyn Spann-Ford",
+    "position": "TE",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 4,
+    "stats": {
+     "rushYds": 1,
+     "recYds": 25,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0037247": {
+    "key": "nflverse:00-0037247",
+    "name": "George Pickens",
+    "position": "WR",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 1.5,
+    "stats": {
+     "recYds": 23,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0037545": {
+    "key": "nflverse:00-0037545",
+    "name": "Rashid Shaheed",
+    "position": "WR",
+    "team": "SEA",
+    "gameKey": "DAL@SEA",
+    "points": 1,
+    "stats": {
+     "recYds": 22,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039793": {
+    "key": "nflverse:00-0039793",
+    "name": "AJ Barner",
+    "position": "TE",
+    "team": "SEA",
+    "gameKey": "DAL@SEA",
+    "points": 15,
+    "stats": {
+     "rushYds": 2,
+     "recYds": 34,
+     "receptions": 1,
+     "rushTdLengths": [
+      1,
+      1
+     ]
+    }
+   },
+   "nflverse:00-0038797": {
+    "key": "nflverse:00-0038797",
+    "name": "Emanuel Wilson",
+    "position": "RB",
+    "team": "SEA",
+    "gameKey": "DAL@SEA",
+    "points": 8.5,
+    "stats": {
+     "rushYds": 87,
+     "recYds": 15,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038551": {
+    "key": "nflverse:00-0038551",
+    "name": "Kendre Miller",
+    "position": "RB",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 0,
+    "stats": {
+     "rushYds": 18
+    }
+   },
+   "nflverse:00-0039410": {
+    "key": "nflverse:00-0039410",
+    "name": "Ryan Flournoy",
+    "position": "WR",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 3,
+    "stats": {
+     "recYds": 33,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0033908": {
+    "key": "nflverse:00-0033908",
+    "name": "Cooper Kupp",
+    "position": "WR",
+    "team": "SEA",
+    "gameKey": "DAL@SEA",
+    "points": 0.5,
+    "stats": {
+     "recYds": 12,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038738": {
+    "key": "nflverse:00-0038738",
+    "name": "Hunter Luepke",
+    "position": "RB",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 0,
+    "stats": {
+     "rushYds": 4
+    }
+   },
+   "nflverse:00-0038547": {
+    "key": "nflverse:00-0038547",
+    "name": "Luke Schoonmaker",
+    "position": "TE",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 2,
+    "stats": {
+     "recYds": 19,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040930": {
+    "key": "nflverse:00-0040930",
+    "name": "Camden Brown",
+    "position": "WR",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0037077": {
+    "key": "nflverse:00-0037077",
+    "name": "Sam Howell",
+    "position": "QB",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 0,
+    "stats": {
+     "passYds": 20
+    }
+   },
+   "nflverse:00-0037692": {
+    "key": "nflverse:00-0037692",
+    "name": "Brandon Aubrey",
+    "position": "K",
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 4,
+    "stats": {
+     "extraPoints": 1,
+     "fgMadeLengths": [
+      29
+     ]
+    }
+   },
+   "nflverse:00-0031492": {
+    "key": "nflverse:00-0031492",
+    "name": "Jason Myers",
+    "position": "K",
+    "team": "SEA",
+    "gameKey": "DAL@SEA",
+    "points": 13.8,
+    "stats": {
+     "extraPoints": 3,
+     "fgMadeLengths": [
+      19,
+      36,
+      42
      ]
     }
    },
@@ -3931,6 +4217,32 @@
      "rushYdsAllowed": 170,
      "sacks": 2,
      "fumbleRecoveries": 1
+    }
+   },
+   "SEA": {
+    "team": "SEA",
+    "gameKey": "DAL@SEA",
+    "points": 14,
+    "stats": {
+     "opponentPoints": 10,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 200,
+     "rushYdsAllowed": 76,
+     "sacks": 2,
+     "interceptions": 2,
+     "fumbleRecoveries": 1
+    }
+   },
+   "DAL": {
+    "team": "DAL",
+    "gameKey": "DAL@SEA",
+    "points": 7,
+    "stats": {
+     "opponentPoints": 36,
+     "offensiveTdsAllowed": 4,
+     "passYdsAllowed": 128,
+     "rushYdsAllowed": 208,
+     "sacks": 1
     }
    },
    "ATL": {
