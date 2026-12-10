@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 13,
- "status": "pending_review",
+ "status": "final",
  "missingGames": [],
  "diffLog": [
   {
@@ -23,12 +23,12 @@
    "note": "no live numbers were recorded for DAL@SEA"
   }
  ],
- "updatedAt": "2026-12-08T21:21:17.458Z",
+ "updatedAt": "2026-12-10T00:04:40.406Z",
  "final": {
   "season": 2026,
   "week": 13,
   "source": "final",
-  "computedAt": "2026-12-08T21:21:17.458Z",
+  "computedAt": "2026-12-10T00:04:40.406Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -4507,5 +4507,7 @@
   "unmatched": [],
   "warnings": []
  },
- "autoFinalizeAt": "2026-12-09T04:00:00.000Z"
+ "autoFinalizeAt": "2026-12-09T04:00:00.000Z",
+ "finalizedAt": "2026-12-10T00:04:40.406Z",
+ "finalizedBy": "auto"
 }

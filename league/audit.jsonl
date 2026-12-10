@@ -10,3 +10,4 @@
 {"at":"2026-11-18T18:02:13.802Z","actor":"system","action":"auto_finalize_week","season":2026,"week":10,"details":{"autoFinalizeAt":"2026-11-18T04:00:00.000Z"}}
 {"at":"2026-11-25T19:14:24.500Z","actor":"system","action":"auto_finalize_week","season":2026,"week":11,"details":{"autoFinalizeAt":"2026-11-25T04:00:00.000Z"}}
 {"at":"2026-12-02T06:53:25.407Z","actor":"system","action":"auto_finalize_week","season":2026,"week":12,"details":{"autoFinalizeAt":"2026-12-02T04:00:00.000Z"}}
+{"at":"2026-12-10T00:04:40.406Z","actor":"system","action":"auto_finalize_week","season":2026,"week":13,"details":{"autoFinalizeAt":"2026-12-09T04:00:00.000Z"}}
