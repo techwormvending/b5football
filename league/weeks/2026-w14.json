@@ -1,0 +1,329 @@
+{
+ "season": 2026,
+ "week": 14,
+ "status": "live",
+ "missingGames": [
+  "ATL@CLE",
+  "BUF@GB",
+  "CHI@MIA",
+  "DEN@NYJ",
+  "HOU@WAS",
+  "IND@PHI",
+  "KC@CIN",
+  "LAC@LV",
+  "LAR@SF",
+  "NO@CAR",
+  "NYG@SEA",
+  "PIT@JAX",
+  "TB@BAL",
+  "TEN@DET"
+ ],
+ "diffLog": [
+  {
+   "at": "2026-12-12T02:27:09.675Z",
+   "kind": "live_vs_final",
+   "entries": [],
+   "note": "no live numbers were recorded for MIN@NE"
+  }
+ ],
+ "updatedAt": "2026-12-12T02:27:09.675Z",
+ "final": {
+  "season": 2026,
+  "week": 14,
+  "source": "final",
+  "computedAt": "2026-12-12T02:27:09.675Z",
+  "delayed": false,
+  "errors": [],
+  "games": [
+   {
+    "gameKey": "MIN@NE",
+    "sourceGameId": "2026_14_MIN_NE",
+    "home": "NE",
+    "away": "MIN",
+    "homeScore": 9,
+    "awayScore": 10,
+    "status": "final",
+    "gameDate": "2026-12-10"
+   }
+  ],
+  "players": {
+   "nflverse:00-0029604": {
+    "key": "nflverse:00-0029604",
+    "name": "Kirk Cousins",
+    "position": "QB",
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 5,
+    "stats": {
+     "passYds": 266,
+     "rushYds": -1,
+     "interceptionsThrown": 2
+    }
+   },
+   "nflverse:00-0036322": {
+    "key": "nflverse:00-0036322",
+    "name": "Justin Jefferson",
+    "position": "WR",
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 7.5,
+    "stats": {
+     "recYds": 83,
+     "receptions": 7
+    }
+   },
+   "nflverse:00-0033293": {
+    "key": "nflverse:00-0033293",
+    "name": "Aaron Jones",
+    "position": "RB",
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 5.5,
+    "stats": {
+     "rushYds": 34,
+     "recYds": 33,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0036425": {
+    "key": "nflverse:00-0036425",
+    "name": "DeeJay Dallas",
+    "position": "RB",
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 0.5,
+    "stats": {
+     "recYds": 12,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037525": {
+    "key": "nflverse:00-0037525",
+    "name": "Jordan Mason",
+    "position": "RB",
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 8.5,
+    "stats": {
+     "rushYds": 38,
+     "recYds": 2,
+     "receptions": 1,
+     "rushTdLengths": [
+      3
+     ]
+    }
+   },
+   "nflverse:00-0038994": {
+    "key": "nflverse:00-0038994",
+    "name": "Jordan Addison",
+    "position": "WR",
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 4,
+    "stats": {
+     "recYds": 60,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0035229": {
+    "key": "nflverse:00-0035229",
+    "name": "T.J. Hockenson",
+    "position": "TE",
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 7,
+    "stats": {
+     "recYds": 48,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0036875": {
+    "key": "nflverse:00-0036875",
+    "name": "Rhamondre Stevenson",
+    "position": "RB",
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 4,
+    "stats": {
+     "rushYds": 34,
+     "recYds": 1,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0038476": {
+    "key": "nflverse:00-0038476",
+    "name": "Tommy DeVito",
+    "position": "QB",
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 1,
+    "stats": {
+     "passYds": 163,
+     "rushYds": 3,
+     "interceptionsThrown": 2
+    }
+   },
+   "nflverse:00-0037816": {
+    "key": "nflverse:00-0037816",
+    "name": "Romeo Doubs",
+    "position": "WR",
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 4,
+    "stats": {
+     "recYds": 54,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0040568": {
+    "key": "nflverse:00-0040568",
+    "name": "Lan Larison",
+    "position": "RB",
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 0,
+    "stats": {
+     "rushYds": 6
+    }
+   },
+   "nflverse:00-0033555": {
+    "key": "nflverse:00-0033555",
+    "name": "Mack Hollins",
+    "position": "WR",
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 1,
+    "stats": {
+     "recYds": 14,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040556": {
+    "key": "nflverse:00-0040556",
+    "name": "Corey Kiner",
+    "position": "RB",
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 0,
+    "stats": {
+     "rushYds": 11
+    }
+   },
+   "nflverse:00-0040509": {
+    "key": "nflverse:00-0040509",
+    "name": "Ben Yurosek",
+    "position": "TE",
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 5,
+    "stats": {
+     "recYds": 28,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0033090": {
+    "key": "nflverse:00-0033090",
+    "name": "Hunter Henry",
+    "position": "TE",
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 5,
+    "stats": {
+     "recYds": 43,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0038621": {
+    "key": "nflverse:00-0038621",
+    "name": "DeMario Douglas",
+    "position": "WR",
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 3.5,
+    "stats": {
+     "recYds": 51,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0035891": {
+    "key": "nflverse:00-0035891",
+    "name": "Cody White",
+    "position": "WR",
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0040563": {
+    "key": "nflverse:00-0040563",
+    "name": "Efton Chism III",
+    "position": "WR",
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0040200": {
+    "key": "nflverse:00-0040200",
+    "name": "Andy Borregales",
+    "position": "K",
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 17.7,
+    "stats": {
+     "fgMadeLengths": [
+      47,
+      60,
+      29
+     ]
+    }
+   },
+   "nflverse:00-0039404": {
+    "key": "nflverse:00-0039404",
+    "name": "Will Reichard",
+    "position": "K",
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 6.7,
+    "stats": {
+     "extraPoints": 1,
+     "fgMadeLengths": [
+      57
+     ]
+    }
+   }
+  },
+  "defenses": {
+   "NE": {
+    "team": "NE",
+    "gameKey": "MIN@NE",
+    "points": 14,
+    "stats": {
+     "opponentPoints": 10,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 252,
+     "rushYdsAllowed": 71,
+     "sacks": 2,
+     "interceptions": 2,
+     "fumbleRecoveries": 1
+    }
+   },
+   "MIN": {
+    "team": "MIN",
+    "gameKey": "MIN@NE",
+    "points": 27,
+    "stats": {
+     "opponentPoints": 9,
+     "offensiveTdsAllowed": 0,
+     "passYdsAllowed": 139,
+     "rushYdsAllowed": 54,
+     "sacks": 3,
+     "interceptions": 2
+    }
+   }
+  },
+  "unmatched": [],
+  "warnings": []
+ },
+ "autoFinalizeAt": "2026-12-16T04:00:00.000Z"
+}
