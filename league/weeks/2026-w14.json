@@ -3,20 +3,11 @@
  "week": 14,
  "status": "live",
  "missingGames": [
-  "ATL@CLE",
   "BUF@GB",
-  "CHI@MIA",
-  "DEN@NYJ",
-  "HOU@WAS",
-  "IND@PHI",
-  "KC@CIN",
   "LAC@LV",
   "LAR@SF",
-  "NO@CAR",
   "NYG@SEA",
-  "PIT@JAX",
-  "TB@BAL",
-  "TEN@DET"
+  "PIT@JAX"
  ],
  "diffLog": [
   {
@@ -24,17 +15,83 @@
    "kind": "live_vs_final",
    "entries": [],
    "note": "no live numbers were recorded for MIN@NE"
+  },
+  {
+   "at": "2026-12-14T00:52:22.039Z",
+   "kind": "live_vs_final",
+   "entries": [],
+   "note": "no live numbers were recorded for ATL@CLE, CHI@MIA, DEN@NYJ, HOU@WAS, IND@PHI, KC@CIN, NO@CAR, TB@BAL, TEN@DET"
   }
  ],
- "updatedAt": "2026-12-13T01:09:13.936Z",
+ "updatedAt": "2026-12-14T00:52:22.039Z",
  "final": {
   "season": 2026,
   "week": 14,
   "source": "final",
-  "computedAt": "2026-12-13T01:09:13.936Z",
+  "computedAt": "2026-12-14T00:52:22.039Z",
   "delayed": false,
   "errors": [],
   "games": [
+   {
+    "gameKey": "ATL@CLE",
+    "sourceGameId": "2026_14_ATL_CLE",
+    "home": "CLE",
+    "away": "ATL",
+    "homeScore": 27,
+    "awayScore": 13,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "CHI@MIA",
+    "sourceGameId": "2026_14_CHI_MIA",
+    "home": "MIA",
+    "away": "CHI",
+    "homeScore": 23,
+    "awayScore": 29,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "DEN@NYJ",
+    "sourceGameId": "2026_14_DEN_NYJ",
+    "home": "NYJ",
+    "away": "DEN",
+    "homeScore": 22,
+    "awayScore": 24,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "HOU@WAS",
+    "sourceGameId": "2026_14_HOU_WAS",
+    "home": "WAS",
+    "away": "HOU",
+    "homeScore": 22,
+    "awayScore": 19,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "IND@PHI",
+    "sourceGameId": "2026_14_IND_PHI",
+    "home": "PHI",
+    "away": "IND",
+    "homeScore": 0,
+    "awayScore": 27,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "KC@CIN",
+    "sourceGameId": "2026_14_KC_CIN",
+    "home": "CIN",
+    "away": "KC",
+    "homeScore": 30,
+    "awayScore": 20,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
    {
     "gameKey": "MIN@NE",
     "sourceGameId": "2026_14_MIN_NE",
@@ -44,9 +101,1736 @@
     "awayScore": 10,
     "status": "final",
     "gameDate": "2026-12-10"
+   },
+   {
+    "gameKey": "NO@CAR",
+    "sourceGameId": "2026_14_NO_CAR",
+    "home": "CAR",
+    "away": "NO",
+    "homeScore": 52,
+    "awayScore": 35,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "TB@BAL",
+    "sourceGameId": "2026_14_TB_BAL",
+    "home": "BAL",
+    "away": "TB",
+    "homeScore": 32,
+    "awayScore": 33,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "TEN@DET",
+    "sourceGameId": "2026_14_TEN_DET",
+    "home": "DET",
+    "away": "TEN",
+    "homeScore": 31,
+    "awayScore": 24,
+    "status": "final",
+    "gameDate": "2026-12-13"
    }
   ],
   "players": {
+   "nflverse:00-0038542": {
+    "key": "nflverse:00-0038542",
+    "name": "Bijan Robinson",
+    "position": "RB",
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 11.5,
+    "stats": {
+     "rushYds": 31,
+     "recYds": 23,
+     "receptions": 3,
+     "recTdLengths": [
+      1
+     ]
+    }
+   },
+   "nflverse:00-0027973": {
+    "key": "nflverse:00-0027973",
+    "name": "Andy Dalton",
+    "position": "QB",
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 19,
+    "stats": {
+     "passYds": 250,
+     "passTdLengths": [
+      16,
+      1
+     ]
+    }
+   },
+   "nflverse:00-0037238": {
+    "key": "nflverse:00-0037238",
+    "name": "Drake London",
+    "position": "WR",
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 18,
+    "stats": {
+     "recYds": 126,
+     "receptions": 8,
+     "recTdLengths": [
+      16
+     ]
+    }
+   },
+   "nflverse:00-0040668": {
+    "key": "nflverse:00-0040668",
+    "name": "Shedeur Sanders",
+    "position": "QB",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 13,
+    "stats": {
+     "passYds": 235,
+     "rushYds": 23,
+     "passTdLengths": [
+      4
+     ]
+    }
+   },
+   "nflverse:00-0040162": {
+    "key": "nflverse:00-0040162",
+    "name": "Dylan Sampson",
+    "position": "RB",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 11,
+    "stats": {
+     "rushYds": 45,
+     "recYds": 56,
+     "receptions": 6
+    }
+   },
+   "nflverse:00-0041547": {
+    "key": "nflverse:00-0041547",
+    "name": "KC Concepcion",
+    "position": "WR",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 8.5,
+    "stats": {
+     "recYds": 79,
+     "receptions": 9
+    }
+   },
+   "nflverse:00-0040663": {
+    "key": "nflverse:00-0040663",
+    "name": "Harold Fannin Jr.",
+    "position": "TE",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 14,
+    "stats": {
+     "recYds": 45,
+     "receptions": 6,
+     "recTdLengths": [
+      4
+     ]
+    }
+   },
+   "nflverse:00-0041037": {
+    "key": "nflverse:00-0041037",
+    "name": "Denzel Boston",
+    "position": "WR",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 1,
+    "stats": {
+     "recYds": 12,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040466": {
+    "key": "nflverse:00-0040466",
+    "name": "Raheim Sanders",
+    "position": "RB",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 24,
+    "stats": {
+     "rushYds": 107,
+     "rushTdLengths": [
+      33,
+      3
+     ]
+    }
+   },
+   "nflverse:00-0036970": {
+    "key": "nflverse:00-0036970",
+    "name": "Kyle Pitts",
+    "position": "TE",
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 6,
+    "stats": {
+     "recYds": 28,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0036407": {
+    "key": "nflverse:00-0036407",
+    "name": "Jerry Jeudy",
+    "position": "WR",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 2,
+    "stats": {
+     "recYds": 15,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0041044": {
+    "key": "nflverse:00-0041044",
+    "name": "Zachariah Branch",
+    "position": "WR",
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 1.5,
+    "stats": {
+     "recYds": 22,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0032392": {
+    "key": "nflverse:00-0032392",
+    "name": "Austin Hooper",
+    "position": "TE",
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0039920": {
+    "key": "nflverse:00-0039920",
+    "name": "Malachi Corley",
+    "position": "WR",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 0.5,
+    "stats": {
+     "recYds": 5,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041131": {
+    "key": "nflverse:00-0041131",
+    "name": "Carsen Ryan",
+    "position": "TE",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 2,
+    "stats": {
+     "recYds": 18,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037741": {
+    "key": "nflverse:00-0037741",
+    "name": "Jahan Dotson",
+    "position": "WR",
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 0.5,
+    "stats": {
+     "recYds": 7,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036630": {
+    "key": "nflverse:00-0036630",
+    "name": "Tylan Wallace",
+    "position": "WR",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 0.5,
+    "stats": {
+     "recYds": 5,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036429": {
+    "key": "nflverse:00-0036429",
+    "name": "Charlie Woerner",
+    "position": "TE",
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 2,
+    "stats": {
+     "recYds": 15,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036906": {
+    "key": "nflverse:00-0036906",
+    "name": "Khalil Herbert",
+    "position": "RB",
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 3.5,
+    "stats": {
+     "recYds": 29,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0038428": {
+    "key": "nflverse:00-0038428",
+    "name": "Andre Szmyt",
+    "position": "K",
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 11.2,
+    "stats": {
+     "extraPoints": 3,
+     "fgMadeLengths": [
+      32,
+      50
+     ]
+    }
+   },
+   "nflverse:00-0038562": {
+    "key": "nflverse:00-0038562",
+    "name": "Jake Moody",
+    "position": "K",
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 1,
+    "stats": {
+     "extraPoints": 1
+    }
+   },
+   "nflverse:00-0039918": {
+    "key": "nflverse:00-0039918",
+    "name": "Caleb Williams",
+    "position": "QB",
+    "team": "CHI",
+    "gameKey": "CHI@MIA",
+    "points": 20,
+    "stats": {
+     "passYds": 222,
+     "rushYds": 20,
+     "interceptionsThrown": 1,
+     "passTdLengths": [
+      30,
+      58
+     ]
+    }
+   },
+   "nflverse:00-0039919": {
+    "key": "nflverse:00-0039919",
+    "name": "Rome Odunze",
+    "position": "WR",
+    "team": "CHI",
+    "gameKey": "CHI@MIA",
+    "points": 4,
+    "stats": {
+     "recYds": 63,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0040236": {
+    "key": "nflverse:00-0040236",
+    "name": "Kyle Monangai",
+    "position": "RB",
+    "team": "CHI",
+    "gameKey": "CHI@MIA",
+    "points": 12.5,
+    "stats": {
+     "rushYds": 82,
+     "recYds": 10,
+     "receptions": 1,
+     "rushTdLengths": [
+      1
+     ]
+    }
+   },
+   "nflverse:00-0035039": {
+    "key": "nflverse:00-0035039",
+    "name": "Stephen Carlson",
+    "position": "TE",
+    "team": "CHI",
+    "gameKey": "CHI@MIA",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0040014": {
+    "key": "nflverse:00-0040014",
+    "name": "Kyle McCord",
+    "position": "QB",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 15,
+    "stats": {
+     "passYds": 315,
+     "rushYds": 15,
+     "passTdLengths": [
+      17
+     ]
+    }
+   },
+   "nflverse:00-0041523": {
+    "key": "nflverse:00-0041523",
+    "name": "Caleb Douglas",
+    "position": "WR",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 8.5,
+    "stats": {
+     "recYds": 34,
+     "receptions": 3,
+     "recTdLengths": [
+      17
+     ]
+    }
+   },
+   "nflverse:00-0039874": {
+    "key": "nflverse:00-0039874",
+    "name": "Jaylen Wright",
+    "position": "RB",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 11.5,
+    "stats": {
+     "rushYds": 21,
+     "recYds": 36,
+     "receptions": 3,
+     "rushTdLengths": [
+      6
+     ]
+    }
+   },
+   "nflverse:00-0041525": {
+    "key": "nflverse:00-0041525",
+    "name": "Chris Bell",
+    "position": "WR",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 2.5,
+    "stats": {
+     "rushYds": -5,
+     "recYds": 36,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0037666": {
+    "key": "nflverse:00-0037666",
+    "name": "Jalen Tolbert",
+    "position": "WR",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 3.5,
+    "stats": {
+     "recYds": 66,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0041096": {
+    "key": "nflverse:00-0041096",
+    "name": "Kaytron Allen",
+    "position": "RB",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 4.5,
+    "stats": {
+     "rushYds": 55,
+     "recYds": 10,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041558": {
+    "key": "nflverse:00-0041558",
+    "name": "Sam Roush",
+    "position": "TE",
+    "team": "CHI",
+    "gameKey": "CHI@MIA",
+    "points": 3,
+    "stats": {
+     "recYds": 28,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0032464": {
+    "key": "nflverse:00-0032464",
+    "name": "Kalif Raymond",
+    "position": "WR",
+    "team": "CHI",
+    "gameKey": "CHI@MIA",
+    "points": 10,
+    "stats": {
+     "recYds": 55,
+     "receptions": 4,
+     "recTdLengths": [
+      30
+     ]
+    }
+   },
+   "nflverse:00-0041436": {
+    "key": "nflverse:00-0041436",
+    "name": "DJ Herman",
+    "position": "RB",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0040735": {
+    "key": "nflverse:00-0040735",
+    "name": "Luther Burden III",
+    "position": "WR",
+    "team": "CHI",
+    "gameKey": "CHI@MIA",
+    "points": 13,
+    "stats": {
+     "recYds": 61,
+     "receptions": 2,
+     "recTdLengths": [
+      58
+     ]
+    }
+   },
+   "nflverse:00-0036020": {
+    "key": "nflverse:00-0036020",
+    "name": "Salvon Ahmed",
+    "position": "RB",
+    "team": "CHI",
+    "gameKey": "CHI@MIA",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 15,
+     "recYds": 5,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037252": {
+    "key": "nflverse:00-0037252",
+    "name": "Greg Dulcich",
+    "position": "TE",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 6,
+    "stats": {
+     "recYds": 34,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0041524": {
+    "key": "nflverse:00-0041524",
+    "name": "Will Kacmarek",
+    "position": "TE",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 3,
+    "stats": {
+     "recYds": 16,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0038930": {
+    "key": "nflverse:00-0038930",
+    "name": "Carlos Washington",
+    "position": "RB",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 0.5,
+    "stats": {
+     "recYds": 7,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041529": {
+    "key": "nflverse:00-0041529",
+    "name": "Kevin Coleman Jr.",
+    "position": "WR",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 5.5,
+    "stats": {
+     "rushYds": 11,
+     "recYds": 70,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0036387": {
+    "key": "nflverse:00-0036387",
+    "name": "Jalen Reagor",
+    "position": "WR",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 0.5,
+    "stats": {
+     "recYds": 6,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0031203": {
+    "key": "nflverse:00-0031203",
+    "name": "Cairo Santos",
+    "position": "K",
+    "team": "CHI",
+    "gameKey": "CHI@MIA",
+    "points": 14.4,
+    "stats": {
+     "fgMadeLengths": [
+      41,
+      43,
+      40
+     ],
+     "extraPoints": 2
+    }
+   },
+   "nflverse:00-0034161": {
+    "key": "nflverse:00-0034161",
+    "name": "Daniel Carlson",
+    "position": "K",
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 13.2,
+    "stats": {
+     "fgMadeLengths": [
+      26,
+      52,
+      26
+     ],
+     "extraPoints": 2
+    }
+   },
+   "nflverse:00-0039732": {
+    "key": "nflverse:00-0039732",
+    "name": "Bo Nix",
+    "position": "QB",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 16,
+    "stats": {
+     "passYds": 314,
+     "rushYds": 6,
+     "interceptionsThrown": 1,
+     "passTdLengths": [
+      20
+     ],
+     "twoPtPasses": 1
+    }
+   },
+   "nflverse:00-0041496": {
+    "key": "nflverse:00-0041496",
+    "name": "Jonah Coleman",
+    "position": "RB",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 8.5,
+    "stats": {
+     "rushYds": 39,
+     "receptions": 1,
+     "rushTdLengths": [
+      4
+     ]
+    }
+   },
+   "nflverse:00-0040730": {
+    "key": "nflverse:00-0040730",
+    "name": "RJ Harvey",
+    "position": "RB",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 9.5,
+    "stats": {
+     "rushYds": 15,
+     "recYds": 66,
+     "receptions": 7
+    }
+   },
+   "nflverse:00-0030565": {
+    "key": "nflverse:00-0030565",
+    "name": "Geno Smith",
+    "position": "QB",
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 9,
+    "stats": {
+     "passYds": 171,
+     "rushYds": 26,
+     "passTdLengths": [
+      1
+     ]
+    }
+   },
+   "nflverse:00-0041511": {
+    "key": "nflverse:00-0041511",
+    "name": "Omar Cooper Jr.",
+    "position": "WR",
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 1.5,
+    "stats": {
+     "recYds": 19,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0038120": {
+    "key": "nflverse:00-0038120",
+    "name": "Breece Hall",
+    "position": "RB",
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 5.5,
+    "stats": {
+     "rushYds": 41,
+     "recYds": 15,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0040736": {
+    "key": "nflverse:00-0040736",
+    "name": "Mason Taylor",
+    "position": "TE",
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 8,
+    "stats": {
+     "recYds": 54,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0036613": {
+    "key": "nflverse:00-0036613",
+    "name": "Jaylen Waddle",
+    "position": "WR",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 4,
+    "stats": {
+     "recYds": 57,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0040134": {
+    "key": "nflverse:00-0040134",
+    "name": "Pat Bryant",
+    "position": "WR",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 12,
+    "stats": {
+     "recYds": 79,
+     "receptions": 4,
+     "recTdLengths": [
+      20
+     ]
+    }
+   },
+   "nflverse:00-0037740": {
+    "key": "nflverse:00-0037740",
+    "name": "Garrett Wilson",
+    "position": "WR",
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 3.5,
+    "stats": {
+     "recYds": 46,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0039794": {
+    "key": "nflverse:00-0039794",
+    "name": "Braelon Allen",
+    "position": "RB",
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 4.5,
+    "stats": {
+     "rushYds": 62,
+     "recYds": 11,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037805": {
+    "key": "nflverse:00-0037805",
+    "name": "Jeremy Ruckert",
+    "position": "TE",
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 2,
+    "stats": {
+     "recYds": 1,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041032": {
+    "key": "nflverse:00-0041032",
+    "name": "Kenyon Sadiq",
+    "position": "TE",
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 3,
+    "stats": {
+     "recYds": 24,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039890": {
+    "key": "nflverse:00-0039890",
+    "name": "Adonai Mitchell",
+    "position": "WR",
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 6.5,
+    "stats": {
+     "recYds": 1,
+     "receptions": 1,
+     "recTdLengths": [
+      1
+     ]
+    }
+   },
+   "nflverse:00-0033881": {
+    "key": "nflverse:00-0033881",
+    "name": "Evan Engram",
+    "position": "TE",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 3,
+    "stats": {
+     "recYds": 27,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036422": {
+    "key": "nflverse:00-0036422",
+    "name": "Adam Trautman",
+    "position": "TE",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 5,
+    "stats": {
+     "recYds": 29,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0034348": {
+    "key": "nflverse:00-0034348",
+    "name": "Courtland Sutton",
+    "position": "WR",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 3,
+    "stats": {
+     "recYds": 15,
+     "receptions": 2,
+     "twoPtReceptions": 1
+    }
+   },
+   "nflverse:00-0036727": {
+    "key": "nflverse:00-0036727",
+    "name": "Adam Prentice",
+    "position": "RB",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0038783": {
+    "key": "nflverse:00-0038783",
+    "name": "Nate Adkins",
+    "position": "TE",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 2,
+    "stats": {
+     "recYds": 4,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039868": {
+    "key": "nflverse:00-0039868",
+    "name": "Troy Franklin",
+    "position": "WR",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 1.5,
+    "stats": {
+     "recYds": 37,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0034794": {
+    "key": "nflverse:00-0034794",
+    "name": "Jason Sanders",
+    "position": "K",
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 21.1,
+    "stats": {
+     "fgMadeLengths": [
+      46,
+      36,
+      55,
+      34,
+      25
+     ],
+     "extraPoints": 1
+    }
+   },
+   "nflverse:00-0032569": {
+    "key": "nflverse:00-0032569",
+    "name": "Wil Lutz",
+    "position": "K",
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 12.3,
+    "stats": {
+     "extraPoints": 1,
+     "fgMadeLengths": [
+      36,
+      38,
+      39
+     ]
+    }
+   },
+   "nflverse:00-0040583": {
+    "key": "nflverse:00-0040583",
+    "name": "Woody Marks",
+    "position": "RB",
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 5.5,
+    "stats": {
+     "rushYds": 40,
+     "recYds": 15,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0039163": {
+    "key": "nflverse:00-0039163",
+    "name": "C.J. Stroud",
+    "position": "QB",
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 12,
+    "stats": {
+     "passYds": 254,
+     "rushYds": 11,
+     "interceptionsThrown": 1,
+     "passTdLengths": [
+      6
+     ]
+    }
+   },
+   "nflverse:00-0036554": {
+    "key": "nflverse:00-0036554",
+    "name": "Nico Collins",
+    "position": "WR",
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 7.5,
+    "stats": {
+     "recYds": 83,
+     "receptions": 7
+    }
+   },
+   "nflverse:00-0039405": {
+    "key": "nflverse:00-0039405",
+    "name": "Jawhar Jordan",
+    "position": "RB",
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 3.5,
+    "stats": {
+     "rushYds": 29,
+     "recYds": 7,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0034383": {
+    "key": "nflverse:00-0034383",
+    "name": "Dalton Schultz",
+    "position": "TE",
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 5,
+    "stats": {
+     "recYds": 31,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0038618": {
+    "key": "nflverse:00-0038618",
+    "name": "Xavier Hutchinson",
+    "position": "WR",
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 10,
+    "stats": {
+     "recYds": 47,
+     "receptions": 6,
+     "recTdLengths": [
+      6
+     ]
+    }
+   },
+   "nflverse:00-0039910": {
+    "key": "nflverse:00-0039910",
+    "name": "Jayden Daniels",
+    "position": "QB",
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 9,
+    "stats": {
+     "passYds": 79,
+     "rushYds": 75,
+     "passTdLengths": [
+      5
+     ]
+    }
+   },
+   "nflverse:00-0040242": {
+    "key": "nflverse:00-0040242",
+    "name": "Jacory Croskey-Merritt",
+    "position": "RB",
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 10.5,
+    "stats": {
+     "rushYds": 130,
+     "recYds": 4,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037809": {
+    "key": "nflverse:00-0037809",
+    "name": "Chig Okonkwo",
+    "position": "TE",
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 4,
+    "stats": {
+     "recYds": 12,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0033699": {
+    "key": "nflverse:00-0033699",
+    "name": "Austin Ekeler",
+    "position": "RB",
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 8.5,
+    "stats": {
+     "rushYds": 26,
+     "recYds": 2,
+     "receptions": 1,
+     "rushTdLengths": [
+      4
+     ]
+    }
+   },
+   "nflverse:00-0039849": {
+    "key": "nflverse:00-0039849",
+    "name": "Marvin Harrison Jr.",
+    "position": "WR",
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 3.5,
+    "stats": {
+     "recYds": 38,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0031588": {
+    "key": "nflverse:00-0031588",
+    "name": "Stefon Diggs",
+    "position": "WR",
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 3,
+    "stats": {
+     "recYds": 48,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0037256": {
+    "key": "nflverse:00-0037256",
+    "name": "Rachaad White",
+    "position": "RB",
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 2.5,
+    "stats": {
+     "rushYds": 21,
+     "recYds": 4,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041472": {
+    "key": "nflverse:00-0041472",
+    "name": "Marlin Klein",
+    "position": "TE",
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 3,
+    "stats": {
+     "recYds": 3,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0038977": {
+    "key": "nflverse:00-0038977",
+    "name": "Tank Dell",
+    "position": "WR",
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 2.5,
+    "stats": {
+     "recYds": 30,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0037742": {
+    "key": "nflverse:00-0037742",
+    "name": "Treylon Burks",
+    "position": "WR",
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0036628": {
+    "key": "nflverse:00-0036628",
+    "name": "John Bates",
+    "position": "TE",
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 8,
+    "stats": {
+     "recYds": 5,
+     "receptions": 1,
+     "recTdLengths": [
+      5
+     ]
+    }
+   },
+   "nflverse:00-0036415": {
+    "key": "nflverse:00-0036415",
+    "name": "Van Jefferson",
+    "position": "WR",
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 0.5,
+    "stats": {
+     "recYds": 4,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0032726": {
+    "key": "nflverse:00-0032726",
+    "name": "Ka'imi Fairbairn",
+    "position": "K",
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 16.2,
+    "stats": {
+     "extraPoints": 1,
+     "fgMadeLengths": [
+      55,
+      37,
+      21,
+      27
+     ]
+    }
+   },
+   "nflverse:00-0041182": {
+    "key": "nflverse:00-0041182",
+    "name": "Drew Stevens",
+    "position": "K",
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 10.5,
+    "stats": {
+     "fgMadeLengths": [
+      28,
+      24,
+      35
+     ],
+     "extraPoints": 1
+    }
+   },
+   "nflverse:00-0039398": {
+    "key": "nflverse:00-0039398",
+    "name": "Joe Milton III",
+    "position": "QB",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 0,
+    "stats": {
+     "passYds": 69,
+     "rushYds": 12,
+     "interceptionsThrown": 1
+    }
+   },
+   "nflverse:00-0034844": {
+    "key": "nflverse:00-0034844",
+    "name": "Saquon Barkley",
+    "position": "RB",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 4.5,
+    "stats": {
+     "rushYds": 43,
+     "recYds": 8,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040024": {
+    "key": "nflverse:00-0040024",
+    "name": "Darius Cooper",
+    "position": "WR",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 1,
+    "stats": {
+     "recYds": 2,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039164": {
+    "key": "nflverse:00-0039164",
+    "name": "Anthony Richardson",
+    "position": "QB",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 27,
+    "stats": {
+     "passYds": 210,
+     "rushYds": 61,
+     "passTdLengths": [
+      41,
+      5,
+      2
+     ]
+    }
+   },
+   "nflverse:00-0039816": {
+    "key": "nflverse:00-0039816",
+    "name": "Anthony Gould",
+    "position": "WR",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 7.5,
+    "stats": {
+     "recYds": 24,
+     "receptions": 3,
+     "recTdLengths": [
+      5
+     ]
+    }
+   },
+   "nflverse:00-0036223": {
+    "key": "nflverse:00-0036223",
+    "name": "Jonathan Taylor",
+    "position": "RB",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 18,
+    "stats": {
+     "rushYds": 107,
+     "recYds": 28,
+     "receptions": 4,
+     "recTdLengths": [
+      2
+     ]
+    }
+   },
+   "nflverse:00-0036271": {
+    "key": "nflverse:00-0036271",
+    "name": "Quez Watkins",
+    "position": "WR",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 9.5,
+    "stats": {
+     "recYds": 41,
+     "receptions": 1,
+     "recTdLengths": [
+      41
+     ]
+    }
+   },
+   "nflverse:00-0030061": {
+    "key": "nflverse:00-0030061",
+    "name": "Zach Ertz",
+    "position": "TE",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 7,
+    "stats": {
+     "recYds": 30,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0040867": {
+    "key": "nflverse:00-0040867",
+    "name": "Makai Lemon",
+    "position": "WR",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 3,
+    "stats": {
+     "recYds": 47,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0033246": {
+    "key": "nflverse:00-0033246",
+    "name": "Johnny Mundt",
+    "position": "TE",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 3,
+    "stats": {
+     "recYds": 11,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040128": {
+    "key": "nflverse:00-0040128",
+    "name": "Tyler Warren",
+    "position": "TE",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 5,
+    "stats": {
+     "recYds": 34,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0032951": {
+    "key": "nflverse:00-0032951",
+    "name": "Laquon Treadwell",
+    "position": "WR",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 4.5,
+    "stats": {
+     "recYds": 56,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0036912": {
+    "key": "nflverse:00-0036912",
+    "name": "DeVonta Smith",
+    "position": "WR",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0041132": {
+    "key": "nflverse:00-0041132",
+    "name": "Deion Burks",
+    "position": "WR",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 0.5,
+    "stats": {
+     "recYds": 13,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041483": {
+    "key": "nflverse:00-0041483",
+    "name": "Eli Stowers",
+    "position": "TE",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0036980": {
+    "key": "nflverse:00-0036980",
+    "name": "Elijah Moore",
+    "position": "WR",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 0,
+    "stats": {
+     "rushYds": 16
+    }
+   },
+   "nflverse:00-0035021": {
+    "key": "nflverse:00-0035021",
+    "name": "Ashton Dulin",
+    "position": "WR",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 1.5,
+    "stats": {
+     "rushYds": 19,
+     "recYds": 9,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037292": {
+    "key": "nflverse:00-0037292",
+    "name": "Andrew Ogletree",
+    "position": "TE",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0040179": {
+    "key": "nflverse:00-0040179",
+    "name": "DJ Giddens",
+    "position": "RB",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 3,
+     "recYds": 5,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037086": {
+    "key": "nflverse:00-0037086",
+    "name": "Grant Calcaterra",
+    "position": "TE",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 2,
+    "stats": {
+     "recYds": 6,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038555": {
+    "key": "nflverse:00-0038555",
+    "name": "Tank Bigsby",
+    "position": "RB",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 0,
+    "stats": {
+     "rushYds": 5
+    }
+   },
+   "nflverse:00-0038400": {
+    "key": "nflverse:00-0038400",
+    "name": "Tanner McKee",
+    "position": "QB",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 0,
+    "stats": {
+     "passYds": 47
+    }
+   },
+   "nflverse:00-0037132": {
+    "key": "nflverse:00-0037132",
+    "name": "Britain Covey",
+    "position": "WR",
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 1,
+    "stats": {
+     "recYds": 12,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039576": {
+    "key": "nflverse:00-0039576",
+    "name": "Spencer Shrader",
+    "position": "K",
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 9.6,
+    "stats": {
+     "fgMadeLengths": [
+      36,
+      23
+     ],
+     "extraPoints": 3
+    }
+   },
+   "nflverse:00-0036442": {
+    "key": "nflverse:00-0036442",
+    "name": "Joe Burrow",
+    "position": "QB",
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 11,
+    "stats": {
+     "passYds": 217,
+     "rushYds": 20,
+     "rushTdLengths": [
+      1
+     ]
+    }
+   },
+   "nflverse:00-0036900": {
+    "key": "nflverse:00-0036900",
+    "name": "Ja'Marr Chase",
+    "position": "WR",
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 7.5,
+    "stats": {
+     "recYds": 80,
+     "receptions": 7
+    }
+   },
+   "nflverse:00-0038597": {
+    "key": "nflverse:00-0038597",
+    "name": "Chase Brown",
+    "position": "RB",
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 16,
+    "stats": {
+     "rushYds": 80,
+     "recYds": 30,
+     "receptions": 4,
+     "rushTdLengths": [
+      1
+     ]
+    }
+   },
+   "nflverse:00-0036410": {
+    "key": "nflverse:00-0036410",
+    "name": "Tee Higgins",
+    "position": "WR",
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 2.5,
+    "stats": {
+     "recYds": 46,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0034829": {
+    "key": "nflverse:00-0034829",
+    "name": "Mike Gesicki",
+    "position": "TE",
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 4,
+    "stats": {
+     "recYds": 39,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0038134": {
+    "key": "nflverse:00-0038134",
+    "name": "Kenneth Walker III",
+    "position": "RB",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 7.5,
+    "stats": {
+     "rushYds": 59,
+     "recYds": 16,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0033873": {
+    "key": "nflverse:00-0033873",
+    "name": "Patrick Mahomes",
+    "position": "QB",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 19,
+    "stats": {
+     "passYds": 243,
+     "rushYds": 22,
+     "interceptionsThrown": 2,
+     "passTdLengths": [
+      21,
+      38
+     ]
+    }
+   },
+   "nflverse:00-0039067": {
+    "key": "nflverse:00-0039067",
+    "name": "Rashee Rice",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 2.5,
+    "stats": {
+     "recYds": 25,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0030506": {
+    "key": "nflverse:00-0030506",
+    "name": "Travis Kelce",
+    "position": "TE",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 23,
+    "stats": {
+     "recYds": 100,
+     "receptions": 7,
+     "recTdLengths": [
+      21
+     ]
+    }
+   },
+   "nflverse:00-0039894": {
+    "key": "nflverse:00-0039894",
+    "name": "Xavier Worthy",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0033526": {
+    "key": "nflverse:00-0033526",
+    "name": "Samaje Perine",
+    "position": "RB",
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 14,
+     "recYds": 7,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040890": {
+    "key": "nflverse:00-0040890",
+    "name": "Cyrus Allen",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 9.5,
+    "stats": {
+     "recYds": 38,
+     "receptions": 1,
+     "recTdLengths": [
+      38
+     ]
+    }
+   },
+   "nflverse:00-0038997": {
+    "key": "nflverse:00-0038997",
+    "name": "Josh Downs",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 1,
+    "stats": {
+     "recYds": 17,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040785": {
+    "key": "nflverse:00-0040785",
+    "name": "Dohnte Meyers",
+    "position": "WR",
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 0,
+    "stats": {
+     "rushYds": 16
+    }
+   },
+   "nflverse:00-0041116": {
+    "key": "nflverse:00-0041116",
+    "name": "Jack Endries",
+    "position": "TE",
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 3,
+    "stats": {
+     "recYds": 14,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0041013": {
+    "key": "nflverse:00-0041013",
+    "name": "Emmett Johnson",
+    "position": "RB",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 0,
+    "stats": {
+     "rushYds": 4
+    }
+   },
+   "nflverse:00-0040298": {
+    "key": "nflverse:00-0040298",
+    "name": "Andrew Armstrong",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 0.5,
+    "stats": {
+     "recYds": 13,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036637": {
+    "key": "nflverse:00-0036637",
+    "name": "Noah Gray",
+    "position": "TE",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 4,
+    "stats": {
+     "recYds": 34,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0041069": {
+    "key": "nflverse:00-0041069",
+    "name": "Colbie Young",
+    "position": "WR",
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 0.5,
+    "stats": {
+     "recYds": 1,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036854": {
+    "key": "nflverse:00-0036854",
+    "name": "Evan McPherson",
+    "position": "K",
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 18,
+    "stats": {
+     "fgMadeLengths": [
+      56,
+      46,
+      48
+     ],
+     "extraPoints": 3
+    }
+   },
+   "nflverse:00-0029597": {
+    "key": "nflverse:00-0029597",
+    "name": "Justin Tucker",
+    "position": "K",
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 9.3,
+    "stats": {
+     "fgMadeLengths": [
+      41,
+      32
+     ],
+     "extraPoints": 2
+    }
+   },
    "nflverse:00-0029604": {
     "key": "nflverse:00-0029604",
     "name": "Kirk Cousins",
@@ -291,9 +2075,1023 @@
       57
      ]
     }
+   },
+   "nflverse:00-0039376": {
+    "key": "nflverse:00-0039376",
+    "name": "Spencer Rattler",
+    "position": "QB",
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 33,
+    "stats": {
+     "passYds": 327,
+     "rushYds": 18,
+     "interceptionsThrown": 2,
+     "rushTdLengths": [
+      5,
+      4
+     ],
+     "passTdLengths": [
+      13,
+      33
+     ]
+    }
+   },
+   "nflverse:00-0041029": {
+    "key": "nflverse:00-0041029",
+    "name": "Jordyn Tyson",
+    "position": "WR",
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 8.5,
+    "stats": {
+     "recYds": 26,
+     "receptions": 3,
+     "recTdLengths": [
+      13
+     ]
+    }
+   },
+   "nflverse:00-0036973": {
+    "key": "nflverse:00-0036973",
+    "name": "Travis Etienne",
+    "position": "RB",
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 11.5,
+    "stats": {
+     "rushYds": 22,
+     "recYds": 37,
+     "receptions": 3,
+     "rushTdLengths": [
+      5
+     ]
+    }
+   },
+   "nflverse:00-0037239": {
+    "key": "nflverse:00-0037239",
+    "name": "Chris Olave",
+    "position": "WR",
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 19.5,
+    "stats": {
+     "recYds": 146,
+     "receptions": 7,
+     "recTdLengths": [
+      33
+     ]
+    }
+   },
+   "nflverse:00-0036555": {
+    "key": "nflverse:00-0036555",
+    "name": "Chuba Hubbard",
+    "position": "RB",
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 33,
+    "stats": {
+     "rushYds": 174,
+     "recYds": 21,
+     "receptions": 2,
+     "rushTdLengths": [
+      1,
+      1,
+      2
+     ]
+    }
+   },
+   "nflverse:00-0039150": {
+    "key": "nflverse:00-0039150",
+    "name": "Bryce Young",
+    "position": "QB",
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 37,
+    "stats": {
+     "passYds": 312,
+     "rushYds": -3,
+     "passTdLengths": [
+      16,
+      58,
+      12,
+      12
+     ]
+    }
+   },
+   "nflverse:00-0039491": {
+    "key": "nflverse:00-0039491",
+    "name": "Jalen Coker",
+    "position": "WR",
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 8,
+    "stats": {
+     "recYds": 90,
+     "receptions": 8
+    }
+   },
+   "nflverse:00-0037005": {
+    "key": "nflverse:00-0037005",
+    "name": "Tommy Tremble",
+    "position": "TE",
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 30,
+    "stats": {
+     "recYds": 87,
+     "receptions": 5,
+     "recTdLengths": [
+      16,
+      58
+     ]
+    }
+   },
+   "nflverse:00-0040124": {
+    "key": "nflverse:00-0040124",
+    "name": "Tetairoa McMillan",
+    "position": "WR",
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 10.5,
+    "stats": {
+     "recYds": 71,
+     "receptions": 5,
+     "recTdLengths": [
+      12
+     ]
+    }
+   },
+   "nflverse:00-0039373": {
+    "key": "nflverse:00-0039373",
+    "name": "Audric Estime",
+    "position": "RB",
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 0,
+    "stats": {
+     "rushYds": 8
+    }
+   },
+   "nflverse:00-0036040": {
+    "key": "nflverse:00-0036040",
+    "name": "Juwan Johnson",
+    "position": "TE",
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 10,
+    "stats": {
+     "recYds": 70,
+     "receptions": 6
+    }
+   },
+   "nflverse:00-0039424": {
+    "key": "nflverse:00-0039424",
+    "name": "Devaughn Vele",
+    "position": "WR",
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 2.5,
+    "stats": {
+     "recYds": 31,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0039344": {
+    "key": "nflverse:00-0039344",
+    "name": "Jonathon Brooks",
+    "position": "RB",
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 11,
+    "stats": {
+     "rushYds": 35,
+     "recYds": 34,
+     "receptions": 2,
+     "recTdLengths": [
+      12
+     ]
+    }
+   },
+   "nflverse:00-0039356": {
+    "key": "nflverse:00-0039356",
+    "name": "Ja'Tavion Sanders",
+    "position": "TE",
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0033906": {
+    "key": "nflverse:00-0033906",
+    "name": "Alvin Kamara",
+    "position": "RB",
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 0.5,
+    "stats": {
+     "recYds": 5,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040187": {
+    "key": "nflverse:00-0040187",
+    "name": "Mitchell Evans",
+    "position": "TE",
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 2,
+    "stats": {
+     "recYds": 9,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041041": {
+    "key": "nflverse:00-0041041",
+    "name": "Oscar Delp",
+    "position": "TE",
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 2,
+    "stats": {
+     "recYds": 12,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038840": {
+    "key": "nflverse:00-0038840",
+    "name": "Brycen Tremayne",
+    "position": "WR",
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0040279": {
+    "key": "nflverse:00-0040279",
+    "name": "Ryan Fitzgerald",
+    "position": "K",
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 11.2,
+    "stats": {
+     "extraPoints": 7,
+     "fgMadeLengths": [
+      42
+     ]
+    }
+   },
+   "nflverse:00-0039229": {
+    "key": "nflverse:00-0039229",
+    "name": "Charlie Smyth",
+    "position": "K",
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 5,
+    "stats": {
+     "extraPoints": 5
+    }
+   },
+   "nflverse:00-0033119": {
+    "key": "nflverse:00-0033119",
+    "name": "Jacoby Brissett",
+    "position": "QB",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 26,
+    "stats": {
+     "passYds": 303,
+     "rushYds": -6,
+     "interceptionsThrown": 1,
+     "passTdLengths": [
+      4,
+      47,
+      6
+     ]
+    }
+   },
+   "nflverse:00-0040870": {
+    "key": "nflverse:00-0040870",
+    "name": "Ja'Kobi Lane",
+    "position": "WR",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 5.5,
+    "stats": {
+     "recYds": 80,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0039792": {
+    "key": "nflverse:00-0039792",
+    "name": "Devontez Walker",
+    "position": "WR",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 1,
+     "recYds": 13,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039064": {
+    "key": "nflverse:00-0039064",
+    "name": "Zay Flowers",
+    "position": "WR",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 16,
+    "stats": {
+     "rushYds": 4,
+     "recYds": 104,
+     "receptions": 4,
+     "recTdLengths": [
+      47
+     ]
+    }
+   },
+   "nflverse:00-0034855": {
+    "key": "nflverse:00-0034855",
+    "name": "Baker Mayfield",
+    "position": "QB",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 33,
+    "stats": {
+     "passYds": 306,
+     "passTdLengths": [
+      7,
+      13,
+      5,
+      10
+     ]
+    }
+   },
+   "nflverse:00-0040129": {
+    "key": "nflverse:00-0040129",
+    "name": "Emeka Egbuka",
+    "position": "WR",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 3.5,
+    "stats": {
+     "recYds": 39,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0040237": {
+    "key": "nflverse:00-0040237",
+    "name": "Tez Johnson",
+    "position": "WR",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 1,
+    "stats": {
+     "recYds": 14,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039361": {
+    "key": "nflverse:00-0039361",
+    "name": "Bucky Irving",
+    "position": "RB",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 6,
+    "stats": {
+     "rushYds": 48,
+     "recYds": 10,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0038129": {
+    "key": "nflverse:00-0038129",
+    "name": "Cade Otton",
+    "position": "TE",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 19,
+    "stats": {
+     "recYds": 65,
+     "receptions": 9,
+     "recTdLengths": [
+      10
+     ]
+    }
+   },
+   "nflverse:00-0032764": {
+    "key": "nflverse:00-0032764",
+    "name": "Derrick Henry",
+    "position": "RB",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 8,
+    "stats": {
+     "rushYds": 26,
+     "rushTdLengths": [
+      4
+     ]
+    }
+   },
+   "nflverse:00-0040879": {
+    "key": "nflverse:00-0040879",
+    "name": "Matthew Hibner",
+    "position": "TE",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 4,
+    "stats": {
+     "recYds": 47,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040887": {
+    "key": "nflverse:00-0040887",
+    "name": "Josh Cuevas",
+    "position": "TE",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 18,
+    "stats": {
+     "recYds": 25,
+     "receptions": 4,
+     "recTdLengths": [
+      4,
+      6
+     ]
+    }
+   },
+   "nflverse:00-0039855": {
+    "key": "nflverse:00-0039855",
+    "name": "Jalen McMillan",
+    "position": "WR",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 7.5,
+    "stats": {
+     "recYds": 22,
+     "receptions": 3,
+     "recTdLengths": [
+      13
+     ]
+    }
+   },
+   "nflverse:00-0041094": {
+    "key": "nflverse:00-0041094",
+    "name": "Bauer Sharp",
+    "position": "TE",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 4,
+    "stats": {
+     "recYds": 28,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0034975": {
+    "key": "nflverse:00-0034975",
+    "name": "Justice Hill",
+    "position": "RB",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 7.5,
+    "stats": {
+     "rushYds": 84,
+     "recYds": 15,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0041048": {
+    "key": "nflverse:00-0041048",
+    "name": "Ted Hurst III",
+    "position": "WR",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 19,
+    "stats": {
+     "recYds": 75,
+     "receptions": 6,
+     "recTdLengths": [
+      7,
+      5
+     ]
+    }
+   },
+   "nflverse:00-0038951": {
+    "key": "nflverse:00-0038951",
+    "name": "Sean Tucker",
+    "position": "RB",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 0,
+    "stats": {
+     "rushYds": 24
+    }
+   },
+   "nflverse:00-0039050": {
+    "key": "nflverse:00-0039050",
+    "name": "Payne Durham",
+    "position": "TE",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 2,
+    "stats": {
+     "recYds": 6,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0034753": {
+    "key": "nflverse:00-0034753",
+    "name": "Mark Andrews",
+    "position": "TE",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 3,
+    "stats": {
+     "recYds": 19,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040259": {
+    "key": "nflverse:00-0040259",
+    "name": "Gage Larvadain",
+    "position": "WR",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0040429": {
+    "key": "nflverse:00-0040429",
+    "name": "Josh Williams",
+    "position": "RB",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 3.5,
+    "stats": {
+     "recYds": 47,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0036816": {
+    "key": "nflverse:00-0036816",
+    "name": "Riley Patterson",
+    "position": "K",
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 6,
+    "stats": {
+     "fgMadeLengths": [
+      23
+     ],
+     "extraPoints": 3
+    }
+   },
+   "nflverse:00-0035358": {
+    "key": "nflverse:00-0035358",
+    "name": "Chase McLaughlin",
+    "position": "K",
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 3,
+    "stats": {
+     "extraPoints": 3
+    }
+   },
+   "nflverse:00-0039364": {
+    "key": "nflverse:00-0039364",
+    "name": "Sione Vaki",
+    "position": "RB",
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 3,
+    "stats": {
+     "rushYds": 36,
+     "recYds": 8,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0033106": {
+    "key": "nflverse:00-0033106",
+    "name": "Jared Goff",
+    "position": "QB",
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 25,
+    "stats": {
+     "passYds": 286,
+     "rushYds": 4,
+     "rushTdLengths": [
+      1
+     ],
+     "passTdLengths": [
+      3,
+      8
+     ]
+    }
+   },
+   "nflverse:00-0036963": {
+    "key": "nflverse:00-0036963",
+    "name": "Amon-Ra St. Brown",
+    "position": "WR",
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 15,
+    "stats": {
+     "recYds": 92,
+     "receptions": 10,
+     "recTdLengths": [
+      3
+     ]
+    }
+   },
+   "nflverse:00-0037240": {
+    "key": "nflverse:00-0037240",
+    "name": "Jameson Williams",
+    "position": "WR",
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 23,
+    "stats": {
+     "rushYds": 3,
+     "recYds": 132,
+     "receptions": 6,
+     "recTdLengths": [
+      8
+     ],
+     "rushTdLengths": [
+      3
+     ]
+    }
+   },
+   "nflverse:00-0040676": {
+    "key": "nflverse:00-0040676",
+    "name": "Cam Ward",
+    "position": "QB",
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 19,
+    "stats": {
+     "passYds": 256,
+     "rushYds": 33,
+     "passTdLengths": [
+      3,
+      4
+     ]
+    }
+   },
+   "nflverse:00-0041438": {
+    "key": "nflverse:00-0041438",
+    "name": "Carnell Tate",
+    "position": "WR",
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 15,
+    "stats": {
+     "recYds": 112,
+     "receptions": 6,
+     "recTdLengths": [
+      3
+     ]
+    }
+   },
+   "nflverse:00-0035261": {
+    "key": "nflverse:00-0035261",
+    "name": "Tony Pollard",
+    "position": "RB",
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 20.5,
+    "stats": {
+     "rushYds": 62,
+     "recYds": 16,
+     "receptions": 5,
+     "rushTdLengths": [
+      4
+     ],
+     "recTdLengths": [
+      4
+     ]
+    }
+   },
+   "nflverse:00-0040170": {
+    "key": "nflverse:00-0040170",
+    "name": "Elic Ayomanor",
+    "position": "WR",
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 3,
+    "stats": {
+     "rushYds": 1,
+     "recYds": 38,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0038115": {
+    "key": "nflverse:00-0038115",
+    "name": "Daniel Bellinger",
+    "position": "TE",
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 2,
+    "stats": {
+     "recYds": 3,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040584": {
+    "key": "nflverse:00-0040584",
+    "name": "Gunnar Helm",
+    "position": "TE",
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 12,
+    "stats": {
+     "recYds": 63,
+     "receptions": 8
+    }
+   },
+   "nflverse:00-0034837": {
+    "key": "nflverse:00-0034837",
+    "name": "Calvin Ridley",
+    "position": "WR",
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0037197": {
+    "key": "nflverse:00-0037197",
+    "name": "Isiah Pacheco",
+    "position": "RB",
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 6.5,
+    "stats": {
+     "rushYds": 57,
+     "recYds": 20,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039065": {
+    "key": "nflverse:00-0039065",
+    "name": "Sam LaPorta",
+    "position": "TE",
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 5,
+    "stats": {
+     "recYds": 28,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0037524": {
+    "key": "nflverse:00-0037524",
+    "name": "Tay Martin",
+    "position": "WR",
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 0.5,
+    "stats": {
+     "recYds": 10,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040522": {
+    "key": "nflverse:00-0040522",
+    "name": "Xavier Restrepo",
+    "position": "WR",
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 2,
+    "stats": {
+     "recYds": 19,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0040886": {
+    "key": "nflverse:00-0040886",
+    "name": "Nicholas Singleton",
+    "position": "RB",
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 0.5,
+    "stats": {
+     "recYds": 5,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038896": {
+    "key": "nflverse:00-0038896",
+    "name": "Jacob Saylors",
+    "position": "RB",
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 1,
+     "recYds": 4,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040669": {
+    "key": "nflverse:00-0040669",
+    "name": "Isaac TeSlaa",
+    "position": "WR",
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 0.5,
+    "stats": {
+     "recYds": 2,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039172": {
+    "key": "nflverse:00-0039172",
+    "name": "Jake Bates",
+    "position": "K",
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 9.8,
+    "stats": {
+     "extraPoints": 4,
+     "fgMadeLengths": [
+      58
+     ]
+    }
+   },
+   "nflverse:00-0035192": {
+    "key": "nflverse:00-0035192",
+    "name": "Joey Slye",
+    "position": "K",
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 6.1,
+    "stats": {
+     "extraPoints": 3,
+     "fgMadeLengths": [
+      31
+     ]
+    }
    }
   },
   "defenses": {
+   "CLE": {
+    "team": "CLE",
+    "gameKey": "ATL@CLE",
+    "points": 7,
+    "stats": {
+     "opponentPoints": 13,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 240,
+     "rushYdsAllowed": 31,
+     "sacks": 1
+    }
+   },
+   "ATL": {
+    "team": "ATL",
+    "gameKey": "ATL@CLE",
+    "points": 3,
+    "stats": {
+     "opponentPoints": 27,
+     "offensiveTdsAllowed": 3,
+     "passYdsAllowed": 226,
+     "rushYdsAllowed": 175,
+     "sacks": 1,
+     "fumbleRecoveries": 1
+    }
+   },
+   "MIA": {
+    "team": "MIA",
+    "gameKey": "CHI@MIA",
+    "points": 3,
+    "stats": {
+     "opponentPoints": 29,
+     "offensiveTdsAllowed": 3,
+     "passYdsAllowed": 210,
+     "rushYdsAllowed": 117,
+     "sacks": 1,
+     "interceptions": 1
+    }
+   },
+   "CHI": {
+    "team": "CHI",
+    "gameKey": "CHI@MIA",
+    "points": 8,
+    "stats": {
+     "opponentPoints": 23,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 308,
+     "rushYdsAllowed": 97,
+     "sacks": 2
+    }
+   },
+   "NYJ": {
+    "team": "NYJ",
+    "gameKey": "DEN@NYJ",
+    "points": 11,
+    "stats": {
+     "opponentPoints": 24,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 295,
+     "rushYdsAllowed": 60,
+     "sacks": 3,
+     "interceptions": 1
+    }
+   },
+   "DEN": {
+    "team": "DEN",
+    "gameKey": "DEN@NYJ",
+    "points": 4,
+    "stats": {
+     "opponentPoints": 22,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 170,
+     "rushYdsAllowed": 129,
+     "sacks": 1
+    }
+   },
+   "WAS": {
+    "team": "WAS",
+    "gameKey": "HOU@WAS",
+    "points": 9,
+    "stats": {
+     "opponentPoints": 19,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 253,
+     "rushYdsAllowed": 80,
+     "sacks": 1,
+     "interceptions": 1
+    }
+   },
+   "HOU": {
+    "team": "HOU",
+    "gameKey": "HOU@WAS",
+    "points": 9,
+    "stats": {
+     "opponentPoints": 22,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 65,
+     "rushYdsAllowed": 252,
+     "sacks": 3
+    }
+   },
+   "PHI": {
+    "team": "PHI",
+    "gameKey": "IND@PHI",
+    "points": 5,
+    "stats": {
+     "opponentPoints": 27,
+     "offensiveTdsAllowed": 3,
+     "passYdsAllowed": 197,
+     "rushYdsAllowed": 190,
+     "sacks": 2,
+     "fumbleRecoveries": 1
+    }
+   },
+   "IND": {
+    "team": "IND",
+    "gameKey": "IND@PHI",
+    "points": 30,
+    "stats": {
+     "opponentPoints": 0,
+     "offensiveTdsAllowed": 0,
+     "passYdsAllowed": 92,
+     "rushYdsAllowed": 76,
+     "sacks": 4,
+     "interceptions": 1,
+     "fumbleRecoveries": 1
+    }
+   },
+   "CIN": {
+    "team": "CIN",
+    "gameKey": "KC@CIN",
+    "points": 20,
+    "stats": {
+     "opponentPoints": 20,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 234,
+     "rushYdsAllowed": 85,
+     "sacks": 2,
+     "interceptions": 2,
+     "fumbleRecoveries": 1,
+     "defFumbleRecoveryTds": 1
+    }
+   },
+   "KC": {
+    "team": "KC",
+    "gameKey": "KC@CIN",
+    "points": 4,
+    "stats": {
+     "opponentPoints": 30,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 200,
+     "rushYdsAllowed": 130,
+     "sacks": 2,
+     "fumbleRecoveries": 1
+    }
+   },
    "NE": {
     "team": "NE",
     "gameKey": "MIN@NE",
@@ -319,6 +3117,84 @@
      "rushYdsAllowed": 54,
      "sacks": 3,
      "interceptions": 2
+    }
+   },
+   "CAR": {
+    "team": "CAR",
+    "gameKey": "NO@CAR",
+    "points": 13,
+    "stats": {
+     "opponentPoints": 35,
+     "offensiveTdsAllowed": 5,
+     "passYdsAllowed": 310,
+     "rushYdsAllowed": 48,
+     "sacks": 3,
+     "interceptions": 2
+    }
+   },
+   "NO": {
+    "team": "NO",
+    "gameKey": "NO@CAR",
+    "points": 2,
+    "stats": {
+     "opponentPoints": 52,
+     "offensiveTdsAllowed": 7,
+     "passYdsAllowed": 293,
+     "rushYdsAllowed": 206,
+     "sacks": 2
+    }
+   },
+   "BAL": {
+    "team": "BAL",
+    "gameKey": "TB@BAL",
+    "points": 16,
+    "stats": {
+     "opponentPoints": 33,
+     "offensiveTdsAllowed": 4,
+     "passYdsAllowed": 268,
+     "rushYdsAllowed": 72,
+     "sacks": 6,
+     "fumbleRecoveries": 1,
+     "defTwoPtReturns": 1
+    }
+   },
+   "TB": {
+    "team": "TB",
+    "gameKey": "TB@BAL",
+    "points": 13,
+    "stats": {
+     "opponentPoints": 32,
+     "offensiveTdsAllowed": 4,
+     "passYdsAllowed": 298,
+     "rushYdsAllowed": 109,
+     "sacks": 1,
+     "interceptions": 1,
+     "fumbleRecoveries": 2,
+     "defFumbleRecoveryTds": 1
+    }
+   },
+   "DET": {
+    "team": "DET",
+    "gameKey": "TEN@DET",
+    "points": 10,
+    "stats": {
+     "opponentPoints": 24,
+     "offensiveTdsAllowed": 3,
+     "passYdsAllowed": 227,
+     "rushYdsAllowed": 96,
+     "sacks": 4
+    }
+   },
+   "TEN": {
+    "team": "TEN",
+    "gameKey": "TEN@DET",
+    "points": 1,
+    "stats": {
+     "opponentPoints": 31,
+     "offensiveTdsAllowed": 4,
+     "passYdsAllowed": 287,
+     "rushYdsAllowed": 101,
+     "sacks": 1
     }
    }
   },
