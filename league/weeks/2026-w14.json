@@ -1,14 +1,8 @@
 {
  "season": 2026,
  "week": 14,
- "status": "live",
- "missingGames": [
-  "BUF@GB",
-  "LAC@LV",
-  "LAR@SF",
-  "NYG@SEA",
-  "PIT@JAX"
- ],
+ "status": "pending_review",
+ "missingGames": [],
  "diffLog": [
   {
    "at": "2026-12-12T02:27:09.675Z",
@@ -21,14 +15,20 @@
    "kind": "live_vs_final",
    "entries": [],
    "note": "no live numbers were recorded for ATL@CLE, CHI@MIA, DEN@NYJ, HOU@WAS, IND@PHI, KC@CIN, NO@CAR, TB@BAL, TEN@DET"
+  },
+  {
+   "at": "2026-12-15T06:36:27.494Z",
+   "kind": "live_vs_final",
+   "entries": [],
+   "note": "no live numbers were recorded for BUF@GB, LAC@LV, LAR@SF, NYG@SEA, PIT@JAX"
   }
  ],
- "updatedAt": "2026-12-14T00:52:22.039Z",
+ "updatedAt": "2026-12-15T06:36:27.494Z",
  "final": {
   "season": 2026,
   "week": 14,
   "source": "final",
-  "computedAt": "2026-12-14T00:52:22.039Z",
+  "computedAt": "2026-12-15T06:36:27.494Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -39,6 +39,16 @@
     "away": "ATL",
     "homeScore": 27,
     "awayScore": 13,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "BUF@GB",
+    "sourceGameId": "2026_14_BUF_GB",
+    "home": "GB",
+    "away": "BUF",
+    "homeScore": 37,
+    "awayScore": 40,
     "status": "final",
     "gameDate": "2026-12-13"
    },
@@ -93,6 +103,26 @@
     "gameDate": "2026-12-13"
    },
    {
+    "gameKey": "LAC@LV",
+    "sourceGameId": "2026_14_LAC_LV",
+    "home": "LV",
+    "away": "LAC",
+    "homeScore": 18,
+    "awayScore": 41,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "LAR@SF",
+    "sourceGameId": "2026_14_LA_SF",
+    "home": "SF",
+    "away": "LAR",
+    "homeScore": 27,
+    "awayScore": 12,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
     "gameKey": "MIN@NE",
     "sourceGameId": "2026_14_MIN_NE",
     "home": "NE",
@@ -111,6 +141,26 @@
     "awayScore": 35,
     "status": "final",
     "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "NYG@SEA",
+    "sourceGameId": "2026_14_NYG_SEA",
+    "home": "SEA",
+    "away": "NYG",
+    "homeScore": 38,
+    "awayScore": 10,
+    "status": "final",
+    "gameDate": "2026-12-13"
+   },
+   {
+    "gameKey": "PIT@JAX",
+    "sourceGameId": "2026_14_PIT_JAX",
+    "home": "JAX",
+    "away": "PIT",
+    "homeScore": 27,
+    "awayScore": 9,
+    "status": "final",
+    "gameDate": "2026-12-14"
    },
    {
     "gameKey": "TB@BAL",
@@ -403,6 +453,326 @@
     "points": 1,
     "stats": {
      "extraPoints": 1
+    }
+   },
+   "nflverse:00-0034827": {
+    "key": "nflverse:00-0034827",
+    "name": "DJ Moore",
+    "position": "WR",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 13.5,
+    "stats": {
+     "rushYds": -8,
+     "recYds": 98,
+     "receptions": 7,
+     "recTdLengths": [
+      9
+     ]
+    }
+   },
+   "nflverse:00-0036264": {
+    "key": "nflverse:00-0036264",
+    "name": "Jordan Love",
+    "position": "QB",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 33,
+    "stats": {
+     "passYds": 282,
+     "rushTdLengths": [
+      1
+     ],
+     "passTdLengths": [
+      38,
+      9,
+      30
+     ]
+    }
+   },
+   "nflverse:00-0038996": {
+    "key": "nflverse:00-0038996",
+    "name": "Tucker Kraft",
+    "position": "TE",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 6,
+    "stats": {
+     "recYds": 47,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0035700": {
+    "key": "nflverse:00-0035700",
+    "name": "Josh Jacobs",
+    "position": "RB",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 13.5,
+    "stats": {
+     "rushYds": 76,
+     "recYds": 15,
+     "receptions": 3,
+     "rushTdLengths": [
+      3
+     ]
+    }
+   },
+   "nflverse:00-0038124": {
+    "key": "nflverse:00-0038124",
+    "name": "Christian Watson",
+    "position": "WR",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 10,
+    "stats": {
+     "recYds": 48,
+     "receptions": 6,
+     "recTdLengths": [
+      9
+     ]
+    }
+   },
+   "nflverse:00-0037248": {
+    "key": "nflverse:00-0037248",
+    "name": "James Cook",
+    "position": "RB",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 25.5,
+    "stats": {
+     "rushYds": 96,
+     "recYds": 21,
+     "receptions": 3,
+     "recTdLengths": [
+      13
+     ],
+     "rushTdLengths": [
+      34
+     ]
+    }
+   },
+   "nflverse:00-0034857": {
+    "key": "nflverse:00-0034857",
+    "name": "Josh Allen",
+    "position": "QB",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 38,
+    "stats": {
+     "passYds": 256,
+     "rushYds": 49,
+     "interceptionsThrown": 1,
+     "passTdLengths": [
+      13,
+      5,
+      9,
+      10
+     ],
+     "rushTdLengths": [
+      1
+     ]
+    }
+   },
+   "nflverse:00-0035689": {
+    "key": "nflverse:00-0035689",
+    "name": "Dawson Knox",
+    "position": "TE",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 3,
+    "stats": {
+     "recYds": 6,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0037261": {
+    "key": "nflverse:00-0037261",
+    "name": "Khalil Shakir",
+    "position": "WR",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 12.5,
+    "stats": {
+     "rushYds": -5,
+     "recYds": 68,
+     "receptions": 9,
+     "recTdLengths": [
+      5
+     ]
+    }
+   },
+   "nflverse:00-0039901": {
+    "key": "nflverse:00-0039901",
+    "name": "Keon Coleman",
+    "position": "WR",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 0.5,
+    "stats": {
+     "recYds": 15,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038933": {
+    "key": "nflverse:00-0038933",
+    "name": "Dalton Kincaid",
+    "position": "TE",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 6,
+    "stats": {
+     "recYds": 38,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0040667": {
+    "key": "nflverse:00-0040667",
+    "name": "Matthew Golden",
+    "position": "WR",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 20,
+    "stats": {
+     "recYds": 94,
+     "receptions": 4,
+     "recTdLengths": [
+      38,
+      30
+     ]
+    }
+   },
+   "nflverse:00-0038685": {
+    "key": "nflverse:00-0038685",
+    "name": "Chris Brooks",
+    "position": "RB",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 1.5,
+    "stats": {
+     "rushYds": 9,
+     "recYds": 9,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0040009": {
+    "key": "nflverse:00-0040009",
+    "name": "Savion Williams",
+    "position": "WR",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 3.5,
+    "stats": {
+     "rushYds": 28,
+     "recYds": 34,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0035537": {
+    "key": "nflverse:00-0035537",
+    "name": "Ty Johnson",
+    "position": "RB",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 1,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040598": {
+    "key": "nflverse:00-0040598",
+    "name": "Mark Redman",
+    "position": "TE",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 2,
+    "stats": {
+     "recYds": 12,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037091": {
+    "key": "nflverse:00-0037091",
+    "name": "Bo Melton",
+    "position": "WR",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 1,
+    "stats": {
+     "rushYds": 25
+    }
+   },
+   "nflverse:00-0033858": {
+    "key": "nflverse:00-0033858",
+    "name": "Jonnu Smith",
+    "position": "TE",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0039875": {
+    "key": "nflverse:00-0039875",
+    "name": "Ray Davis",
+    "position": "RB",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 0,
+    "stats": {
+     "rushYds": 6
+    }
+   },
+   "nflverse:00-0038679": {
+    "key": "nflverse:00-0038679",
+    "name": "Tyrell Shavers",
+    "position": "WR",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 6.5,
+    "stats": {
+     "recYds": 10,
+     "receptions": 1,
+     "recTdLengths": [
+      10
+     ]
+    }
+   },
+   "nflverse:00-0040352": {
+    "key": "nflverse:00-0040352",
+    "name": "Coleman Owen",
+    "position": "WR",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 0.5,
+    "stats": {
+     "recYds": 23,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040899": {
+    "key": "nflverse:00-0040899",
+    "name": "Trey Smack",
+    "position": "K",
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 7.3,
+    "stats": {
+     "fgMadeLengths": [
+      33
+     ],
+     "extraPoints": 4
+    }
+   },
+   "nflverse:00-0036162": {
+    "key": "nflverse:00-0036162",
+    "name": "Tyler Bass",
+    "position": "K",
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 4,
+    "stats": {
+     "extraPoints": 4
     }
    },
    "nflverse:00-0039918": {
@@ -1831,6 +2201,617 @@
      "extraPoints": 2
     }
    },
+   "nflverse:00-0036355": {
+    "key": "nflverse:00-0036355",
+    "name": "Justin Herbert",
+    "position": "QB",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 36,
+    "stats": {
+     "passYds": 272,
+     "rushYds": 57,
+     "interceptionsThrown": 1,
+     "passTdLengths": [
+      19,
+      70,
+      17
+     ],
+     "rushTdLengths": [
+      1
+     ]
+    }
+   },
+   "nflverse:00-0038544": {
+    "key": "nflverse:00-0038544",
+    "name": "Quentin Johnston",
+    "position": "WR",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 20.5,
+    "stats": {
+     "recYds": 136,
+     "receptions": 5,
+     "recTdLengths": [
+      70
+     ]
+    }
+   },
+   "nflverse:00-0040666": {
+    "key": "nflverse:00-0040666",
+    "name": "Omarion Hampton",
+    "position": "RB",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 10.5,
+    "stats": {
+     "rushYds": 52,
+     "recYds": 7,
+     "receptions": 1,
+     "rushTdLengths": [
+      4
+     ]
+    }
+   },
+   "nflverse:00-0038573": {
+    "key": "nflverse:00-0038573",
+    "name": "Derius Davis",
+    "position": "WR",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 0.5,
+    "stats": {
+     "recYds": 14,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039915": {
+    "key": "nflverse:00-0039915",
+    "name": "Ladd McConkey",
+    "position": "WR",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 11,
+    "stats": {
+     "recYds": 60,
+     "receptions": 6,
+     "recTdLengths": [
+      19
+     ]
+    }
+   },
+   "nflverse:00-0041562": {
+    "key": "nflverse:00-0041562",
+    "name": "Fernando Mendoza",
+    "position": "QB",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 5,
+    "stats": {
+     "passYds": 211,
+     "rushYds": 19
+    }
+   },
+   "nflverse:00-0040729": {
+    "key": "nflverse:00-0040729",
+    "name": "Jack Bech",
+    "position": "WR",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 3,
+    "stats": {
+     "recYds": 54,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040122": {
+    "key": "nflverse:00-0040122",
+    "name": "Ashton Jeanty",
+    "position": "RB",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 8,
+    "stats": {
+     "passYds": 5,
+     "rushYds": 54,
+     "recYds": 29,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0037487": {
+    "key": "nflverse:00-0037487",
+    "name": "Deven Thompkins",
+    "position": "WR",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 1,
+    "stats": {
+     "recYds": 23,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039338": {
+    "key": "nflverse:00-0039338",
+    "name": "Brock Bowers",
+    "position": "TE",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 7,
+    "stats": {
+     "recYds": 55,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0039066": {
+    "key": "nflverse:00-0039066",
+    "name": "Michael Mayer",
+    "position": "TE",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 5,
+    "stats": {
+     "recYds": 27,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0040878": {
+    "key": "nflverse:00-0040878",
+    "name": "Mike Washington Jr.",
+    "position": "RB",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 4,
+    "stats": {
+     "rushYds": 58
+    }
+   },
+   "nflverse:00-0038454": {
+    "key": "nflverse:00-0038454",
+    "name": "Keaton Mitchell",
+    "position": "RB",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0033885": {
+    "key": "nflverse:00-0033885",
+    "name": "David Njoku",
+    "position": "TE",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 3,
+    "stats": {
+     "recYds": 24,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040184": {
+    "key": "nflverse:00-0040184",
+    "name": "KeAndre Lambert-Smith",
+    "position": "WR",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0038046": {
+    "key": "nflverse:00-0038046",
+    "name": "Charlie Kolar",
+    "position": "TE",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 2,
+    "stats": {
+     "recYds": 8,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0034365": {
+    "key": "nflverse:00-0034365",
+    "name": "Ian Thomas",
+    "position": "TE",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 3,
+    "stats": {
+     "recYds": 13,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0037291": {
+    "key": "nflverse:00-0037291",
+    "name": "Jalen Nailor",
+    "position": "WR",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 0.5,
+    "stats": {
+     "recYds": 7,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037304": {
+    "key": "nflverse:00-0037304",
+    "name": "Connor Heyward",
+    "position": "RB",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 0.5,
+    "stats": {
+     "recYds": 7,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038563": {
+    "key": "nflverse:00-0038563",
+    "name": "Tre Tucker",
+    "position": "WR",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 14.5,
+    "stats": {
+     "recYds": 87,
+     "receptions": 5,
+     "recTdLengths": [
+      34
+     ]
+    }
+   },
+   "nflverse:00-0040189": {
+    "key": "nflverse:00-0040189",
+    "name": "Oronde Gadsden II",
+    "position": "TE",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 10,
+    "stats": {
+     "recYds": 23,
+     "receptions": 2,
+     "recTdLengths": [
+      17
+     ]
+    }
+   },
+   "nflverse:00-0038579": {
+    "key": "nflverse:00-0038579",
+    "name": "Aidan O'Connell",
+    "position": "QB",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 9,
+    "stats": {
+     "passYds": 92,
+     "passTdLengths": [
+      34
+     ]
+    }
+   },
+   "nflverse:00-0039407": {
+    "key": "nflverse:00-0039407",
+    "name": "Dylan Laube",
+    "position": "RB",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 2,
+     "recYds": 6,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037093": {
+    "key": "nflverse:00-0037093",
+    "name": "Dareke Young",
+    "position": "WR",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0037224": {
+    "key": "nflverse:00-0037224",
+    "name": "Cameron Dicker",
+    "position": "K",
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 5,
+    "stats": {
+     "extraPoints": 5
+    }
+   },
+   "nflverse:00-0035269": {
+    "key": "nflverse:00-0035269",
+    "name": "Matt Gay",
+    "position": "K",
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 16.3,
+    "stats": {
+     "fgMadeLengths": [
+      38,
+      37,
+      34,
+      54
+     ]
+    }
+   },
+   "nflverse:00-0039738": {
+    "key": "nflverse:00-0039738",
+    "name": "Blake Corum",
+    "position": "RB",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 8.5,
+    "stats": {
+     "rushYds": 93,
+     "recYds": 18,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0026498": {
+    "key": "nflverse:00-0026498",
+    "name": "Matthew Stafford",
+    "position": "QB",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 3,
+    "stats": {
+     "passYds": 236,
+     "rushYds": -4,
+     "interceptionsThrown": 2
+    }
+   },
+   "nflverse:00-0033280": {
+    "key": "nflverse:00-0033280",
+    "name": "Christian McCaffrey",
+    "position": "RB",
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 9.5,
+    "stats": {
+     "rushYds": 69,
+     "recYds": 37,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0037834": {
+    "key": "nflverse:00-0037834",
+    "name": "Brock Purdy",
+    "position": "QB",
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 17,
+    "stats": {
+     "passYds": 217,
+     "rushYds": 28,
+     "passTdLengths": [
+      13,
+      5
+     ]
+    }
+   },
+   "nflverse:00-0029892": {
+    "key": "nflverse:00-0029892",
+    "name": "Kyle Juszczyk",
+    "position": "RB",
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 7,
+    "stats": {
+     "recYds": 11,
+     "receptions": 2,
+     "recTdLengths": [
+      5
+     ]
+    }
+   },
+   "nflverse:00-0031408": {
+    "key": "nflverse:00-0031408",
+    "name": "Mike Evans",
+    "position": "WR",
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 0.5,
+    "stats": {
+     "recYds": 18,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037840": {
+    "key": "nflverse:00-0037840",
+    "name": "Kyren Williams",
+    "position": "RB",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 2,
+    "stats": {
+     "rushYds": 35
+    }
+   },
+   "nflverse:00-0041510": {
+    "key": "nflverse:00-0041510",
+    "name": "Max Klare",
+    "position": "TE",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 2,
+    "stats": {
+     "recYds": 11,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036244": {
+    "key": "nflverse:00-0036244",
+    "name": "Colby Parkinson",
+    "position": "TE",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 6,
+    "stats": {
+     "recYds": 43,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0041399": {
+    "key": "nflverse:00-0041399",
+    "name": "CJ Daniels",
+    "position": "WR",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 0.5,
+    "stats": {
+     "recYds": 20,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0035719": {
+    "key": "nflverse:00-0035719",
+    "name": "Deebo Samuel Sr.",
+    "position": "WR",
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 7,
+    "stats": {
+     "rushYds": 2,
+     "recYds": 80,
+     "receptions": 6
+    }
+   },
+   "nflverse:00-0030279": {
+    "key": "nflverse:00-0030279",
+    "name": "Keenan Allen",
+    "position": "WR",
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 2.5,
+    "stats": {
+     "recYds": 29,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0033288": {
+    "key": "nflverse:00-0033288",
+    "name": "George Kittle",
+    "position": "TE",
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 11,
+    "stats": {
+     "recYds": 20,
+     "receptions": 3,
+     "recTdLengths": [
+      13
+     ]
+    }
+   },
+   "nflverse:00-0033110": {
+    "key": "nflverse:00-0033110",
+    "name": "Tyler Higbee",
+    "position": "TE",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 5,
+    "stats": {
+     "recYds": 37,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0041052": {
+    "key": "nflverse:00-0041052",
+    "name": "Kaelon Black",
+    "position": "RB",
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 12.5,
+    "stats": {
+     "rushYds": 54,
+     "recYds": 6,
+     "receptions": 1,
+     "rushTdLengths": [
+      24
+     ]
+    }
+   },
+   "nflverse:00-0040590": {
+    "key": "nflverse:00-0040590",
+    "name": "Konata Mumpfield",
+    "position": "WR",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 3.5,
+    "stats": {
+     "recYds": 47,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0032775": {
+    "key": "nflverse:00-0032775",
+    "name": "Demarcus Robinson",
+    "position": "WR",
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 0.5,
+    "stats": {
+     "recYds": 16,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036849": {
+    "key": "nflverse:00-0036849",
+    "name": "Tutu Atwell",
+    "position": "WR",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 2.5,
+    "stats": {
+     "recYds": 48,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0038359": {
+    "key": "nflverse:00-0038359",
+    "name": "Xavier Smith",
+    "position": "WR",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 1,
+    "stats": {
+     "recYds": 12,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0029822": {
+    "key": "nflverse:00-0029822",
+    "name": "Brandon McManus",
+    "position": "K",
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 14.2,
+    "stats": {
+     "fgMadeLengths": [
+      27,
+      29,
+      49,
+      33
+     ]
+    }
+   },
+   "nflverse:00-0034173": {
+    "key": "nflverse:00-0034173",
+    "name": "Eddy Pineiro",
+    "position": "K",
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 12.3,
+    "stats": {
+     "extraPoints": 3,
+     "fgMadeLengths": [
+      51,
+      42
+     ]
+    }
+   },
    "nflverse:00-0029604": {
     "key": "nflverse:00-0029604",
     "name": "Kirk Cousins",
@@ -2350,6 +3331,574 @@
     "points": 5,
     "stats": {
      "extraPoints": 5
+    }
+   },
+   "nflverse:00-0040715": {
+    "key": "nflverse:00-0040715",
+    "name": "Cam Skattebo",
+    "position": "RB",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 4.5,
+    "stats": {
+     "rushYds": 45,
+     "recYds": 7,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039384": {
+    "key": "nflverse:00-0039384",
+    "name": "Tyrone Tracy Jr.",
+    "position": "RB",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 5,
+     "recYds": 7,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039923": {
+    "key": "nflverse:00-0039923",
+    "name": "J.J. McCarthy",
+    "position": "QB",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 10,
+    "stats": {
+     "passYds": 166,
+     "rushYds": 35,
+     "interceptionsThrown": 1,
+     "passTdLengths": [
+      19
+     ]
+    }
+   },
+   "nflverse:00-0039337": {
+    "key": "nflverse:00-0039337",
+    "name": "Malik Nabers",
+    "position": "WR",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 5.5,
+    "stats": {
+     "recYds": 66,
+     "receptions": 7
+    }
+   },
+   "nflverse:00-0037838": {
+    "key": "nflverse:00-0037838",
+    "name": "Isaiah Likely",
+    "position": "TE",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 18,
+    "stats": {
+     "recYds": 66,
+     "receptions": 7,
+     "recTdLengths": [
+      19
+     ]
+    }
+   },
+   "nflverse:00-0034869": {
+    "key": "nflverse:00-0034869",
+    "name": "Sam Darnold",
+    "position": "QB",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 41,
+    "stats": {
+     "passYds": 234,
+     "passTdLengths": [
+      6,
+      2,
+      11,
+      18,
+      89
+     ]
+    }
+   },
+   "nflverse:00-0039793": {
+    "key": "nflverse:00-0039793",
+    "name": "AJ Barner",
+    "position": "TE",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 2,
+    "stats": {
+     "recYds": 10,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0039165": {
+    "key": "nflverse:00-0039165",
+    "name": "Zach Charbonnet",
+    "position": "RB",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 13,
+    "stats": {
+     "rushYds": 65,
+     "recYds": 24,
+     "receptions": 2,
+     "recTdLengths": [
+      6
+     ]
+    }
+   },
+   "nflverse:00-0038496": {
+    "key": "nflverse:00-0038496",
+    "name": "Xavier Gipson",
+    "position": "WR",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 1,
+     "recYds": 20,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0031503": {
+    "key": "nflverse:00-0031503",
+    "name": "Jameis Winston",
+    "position": "QB",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": -1,
+    "stats": {
+     "rushYds": 1,
+     "interceptionsThrown": 1
+    }
+   },
+   "nflverse:00-0038543": {
+    "key": "nflverse:00-0038543",
+    "name": "Jaxon Smith-Njigba",
+    "position": "WR",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 37.5,
+    "stats": {
+     "recYds": 171,
+     "receptions": 7,
+     "recTdLengths": [
+      11,
+      18,
+      89
+     ]
+    }
+   },
+   "nflverse:00-0033576": {
+    "key": "nflverse:00-0033576",
+    "name": "Eric Saubert",
+    "position": "TE",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 2,
+    "stats": {
+     "recYds": 10,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0033376": {
+    "key": "nflverse:00-0033376",
+    "name": "Patrick Ricard",
+    "position": "RB",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0037545": {
+    "key": "nflverse:00-0037545",
+    "name": "Rashid Shaheed",
+    "position": "WR",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 1,
+    "stats": {
+     "recYds": 17,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0033908": {
+    "key": "nflverse:00-0033908",
+    "name": "Cooper Kupp",
+    "position": "WR",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 6.5,
+    "stats": {
+     "recYds": 2,
+     "receptions": 1,
+     "recTdLengths": [
+      2
+     ]
+    }
+   },
+   "nflverse:00-0041042": {
+    "key": "nflverse:00-0041042",
+    "name": "Malachi Fields",
+    "position": "WR",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0038797": {
+    "key": "nflverse:00-0038797",
+    "name": "Emanuel Wilson",
+    "position": "RB",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 4,
+    "stats": {
+     "rushYds": 72
+    }
+   },
+   "nflverse:00-0040225": {
+    "key": "nflverse:00-0040225",
+    "name": "Thomas Fidone II",
+    "position": "TE",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0036309": {
+    "key": "nflverse:00-0036309",
+    "name": "Darnell Mooney",
+    "position": "WR",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0037745": {
+    "key": "nflverse:00-0037745",
+    "name": "Velus Jones Jr.",
+    "position": "RB",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 0,
+    "stats": {
+     "rushYds": -1
+    }
+   },
+   "nflverse:00-0040673": {
+    "key": "nflverse:00-0040673",
+    "name": "Jalen Milroe",
+    "position": "QB",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0040058": {
+    "key": "nflverse:00-0040058",
+    "name": "Nick Kallerup",
+    "position": "TE",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0035250": {
+    "key": "nflverse:00-0035250",
+    "name": "Devin Singletary",
+    "position": "RB",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 0,
+    "stats": {
+     "rushYds": 13
+    }
+   },
+   "nflverse:00-0031492": {
+    "key": "nflverse:00-0031492",
+    "name": "Jason Myers",
+    "position": "K",
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 8,
+    "stats": {
+     "extraPoints": 5,
+     "fgMadeLengths": [
+      30
+     ]
+    }
+   },
+   "nflverse:00-0041145": {
+    "key": "nflverse:00-0041145",
+    "name": "Dominic Zvada",
+    "position": "K",
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 4,
+    "stats": {
+     "extraPoints": 1,
+     "fgMadeLengths": [
+      25
+     ]
+    }
+   },
+   "nflverse:00-0040719": {
+    "key": "nflverse:00-0040719",
+    "name": "Bhayshul Tuten",
+    "position": "RB",
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 12,
+    "stats": {
+     "rushYds": 79,
+     "rushTdLengths": [
+      5
+     ]
+    }
+   },
+   "nflverse:00-0036971": {
+    "key": "nflverse:00-0036971",
+    "name": "Trevor Lawrence",
+    "position": "QB",
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 8,
+    "stats": {
+     "passYds": 175,
+     "rushYds": 2,
+     "interceptionsThrown": 1,
+     "passTdLengths": [
+      5
+     ]
+    }
+   },
+   "nflverse:00-0039893": {
+    "key": "nflverse:00-0039893",
+    "name": "Brian Thomas Jr.",
+    "position": "WR",
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 0.5,
+    "stats": {
+     "recYds": 10,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037228": {
+    "key": "nflverse:00-0037228",
+    "name": "Jaylen Warren",
+    "position": "RB",
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 5.5,
+    "stats": {
+     "rushYds": 42,
+     "recYds": 22,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0034771": {
+    "key": "nflverse:00-0034771",
+    "name": "Mason Rudolph",
+    "position": "QB",
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 4,
+    "stats": {
+     "passYds": 231,
+     "rushYds": 6,
+     "interceptionsThrown": 1
+    }
+   },
+   "nflverse:00-0038935": {
+    "key": "nflverse:00-0038935",
+    "name": "Brenton Strange",
+    "position": "TE",
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0034960": {
+    "key": "nflverse:00-0034960",
+    "name": "Jakobi Meyers",
+    "position": "WR",
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 14.5,
+    "stats": {
+     "recYds": 88,
+     "receptions": 9,
+     "recTdLengths": [
+      5
+     ]
+    }
+   },
+   "nflverse:00-0038558": {
+    "key": "nflverse:00-0038558",
+    "name": "Darnell Washington",
+    "position": "TE",
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 2,
+    "stats": {
+     "recYds": 6,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036894": {
+    "key": "nflverse:00-0036894",
+    "name": "Pat Freiermuth",
+    "position": "TE",
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 8,
+    "stats": {
+     "recYds": 52,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0039739": {
+    "key": "nflverse:00-0039739",
+    "name": "Roman Wilson",
+    "position": "WR",
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 0.5,
+    "stats": {
+     "recYds": 20,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036139": {
+    "key": "nflverse:00-0036139",
+    "name": "Rico Dowdle",
+    "position": "RB",
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 1.5,
+    "stats": {
+     "rushYds": 8,
+     "recYds": 7,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0036158": {
+    "key": "nflverse:00-0036158",
+    "name": "J.K. Dobbins",
+    "position": "RB",
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 8,
+    "stats": {
+     "rushYds": 47,
+     "rushTdLengths": [
+      8
+     ]
+    }
+   },
+   "nflverse:00-0040238": {
+    "key": "nflverse:00-0040238",
+    "name": "LeQuint Allen Jr.",
+    "position": "RB",
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 0.5,
+    "stats": {
+     "recYds": 11,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0035640": {
+    "key": "nflverse:00-0035640",
+    "name": "DK Metcalf",
+    "position": "WR",
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 5.5,
+    "stats": {
+     "recYds": 91,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0036252": {
+    "key": "nflverse:00-0036252",
+    "name": "Michael Pittman",
+    "position": "WR",
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 0.5,
+    "stats": {
+     "recYds": 7,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041100": {
+    "key": "nflverse:00-0041100",
+    "name": "Josh Cameron",
+    "position": "WR",
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 3.5,
+    "stats": {
+     "recYds": 49,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0041503": {
+    "key": "nflverse:00-0041503",
+    "name": "Nate Boerkircher",
+    "position": "TE",
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 2,
+    "stats": {
+     "recYds": 17,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0041489": {
+    "key": "nflverse:00-0041489",
+    "name": "Germie Bernard",
+    "position": "WR",
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 2.5,
+    "stats": {
+     "recYds": 26,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0031136": {
+    "key": "nflverse:00-0031136",
+    "name": "Chris Boswell",
+    "position": "K",
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 12.2,
+    "stats": {
+     "fgMadeLengths": [
+      32,
+      36,
+      54
+     ]
+    }
+   },
+   "nflverse:00-0039409": {
+    "key": "nflverse:00-0039409",
+    "name": "Cam Little",
+    "position": "K",
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 9,
+    "stats": {
+     "fgMadeLengths": [
+      28,
+      22
+     ],
+     "extraPoints": 3
     }
    },
    "nflverse:00-0033119": {
@@ -2962,6 +4511,30 @@
      "fumbleRecoveries": 1
     }
    },
+   "GB": {
+    "team": "GB",
+    "gameKey": "BUF@GB",
+    "points": 4,
+    "stats": {
+     "opponentPoints": 40,
+     "offensiveTdsAllowed": 6,
+     "passYdsAllowed": 256,
+     "rushYdsAllowed": 139,
+     "interceptions": 1,
+     "fumbleRecoveries": 1
+    }
+   },
+   "BUF": {
+    "team": "BUF",
+    "gameKey": "BUF@GB",
+    "points": 0,
+    "stats": {
+     "opponentPoints": 37,
+     "offensiveTdsAllowed": 5,
+     "passYdsAllowed": 282,
+     "rushYdsAllowed": 138
+    }
+   },
    "MIA": {
     "team": "MIA",
     "gameKey": "CHI@MIA",
@@ -3092,6 +4665,57 @@
      "fumbleRecoveries": 1
     }
    },
+   "LV": {
+    "team": "LV",
+    "gameKey": "LAC@LV",
+    "points": 5,
+    "stats": {
+     "opponentPoints": 41,
+     "offensiveTdsAllowed": 5,
+     "passYdsAllowed": 259,
+     "rushYdsAllowed": 109,
+     "sacks": 3,
+     "interceptions": 1
+    }
+   },
+   "LAC": {
+    "team": "LAC",
+    "gameKey": "LAC@LV",
+    "points": 13,
+    "stats": {
+     "opponentPoints": 18,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 267,
+     "rushYdsAllowed": 133,
+     "sacks": 7,
+     "kickReturnTds": 1
+    }
+   },
+   "SF": {
+    "team": "SF",
+    "gameKey": "LAR@SF",
+    "points": 17,
+    "stats": {
+     "opponentPoints": 12,
+     "offensiveTdsAllowed": 0,
+     "passYdsAllowed": 199,
+     "rushYdsAllowed": 124,
+     "sacks": 4,
+     "interceptions": 2
+    }
+   },
+   "LAR": {
+    "team": "LAR",
+    "gameKey": "LAR@SF",
+    "points": 1,
+    "stats": {
+     "opponentPoints": 27,
+     "offensiveTdsAllowed": 3,
+     "passYdsAllowed": 209,
+     "rushYdsAllowed": 153,
+     "sacks": 1
+    }
+   },
    "NE": {
     "team": "NE",
     "gameKey": "MIN@NE",
@@ -3142,6 +4766,58 @@
      "passYdsAllowed": 293,
      "rushYdsAllowed": 206,
      "sacks": 2
+    }
+   },
+   "SEA": {
+    "team": "SEA",
+    "gameKey": "NYG@SEA",
+    "points": 17,
+    "stats": {
+     "opponentPoints": 10,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 119,
+     "rushYdsAllowed": 100,
+     "sacks": 6,
+     "interceptions": 2,
+     "blockedPunts": 1
+    }
+   },
+   "NYG": {
+    "team": "NYG",
+    "gameKey": "NYG@SEA",
+    "points": 2,
+    "stats": {
+     "opponentPoints": 38,
+     "offensiveTdsAllowed": 5,
+     "passYdsAllowed": 222,
+     "rushYdsAllowed": 136,
+     "sacks": 2
+    }
+   },
+   "JAX": {
+    "team": "JAX",
+    "gameKey": "PIT@JAX",
+    "points": 19,
+    "stats": {
+     "opponentPoints": 9,
+     "offensiveTdsAllowed": 0,
+     "passYdsAllowed": 214,
+     "rushYdsAllowed": 56,
+     "sacks": 3,
+     "interceptions": 1
+    }
+   },
+   "PIT": {
+    "team": "PIT",
+    "gameKey": "PIT@JAX",
+    "points": 5,
+    "stats": {
+     "opponentPoints": 27,
+     "offensiveTdsAllowed": 3,
+     "passYdsAllowed": 175,
+     "rushYdsAllowed": 128,
+     "interceptions": 1,
+     "fumbleRecoveries": 1
     }
    },
    "BAL": {
