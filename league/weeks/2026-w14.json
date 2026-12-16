@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "status": "pending_review",
+ "status": "final",
  "missingGames": [],
  "diffLog": [
   {
@@ -23,12 +23,12 @@
    "note": "no live numbers were recorded for BUF@GB, LAC@LV, LAR@SF, NYG@SEA, PIT@JAX"
   }
  ],
- "updatedAt": "2026-12-15T06:36:27.494Z",
+ "updatedAt": "2026-12-16T04:18:23.109Z",
  "final": {
   "season": 2026,
   "week": 14,
   "source": "final",
-  "computedAt": "2026-12-15T06:36:27.494Z",
+  "computedAt": "2026-12-16T04:18:23.109Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -4877,5 +4877,7 @@
   "unmatched": [],
   "warnings": []
  },
- "autoFinalizeAt": "2026-12-16T04:00:00.000Z"
+ "autoFinalizeAt": "2026-12-16T04:00:00.000Z",
+ "finalizedAt": "2026-12-16T04:18:23.109Z",
+ "finalizedBy": "auto"
 }
