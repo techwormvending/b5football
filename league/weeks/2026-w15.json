@@ -1,0 +1,403 @@
+{
+ "season": 2026,
+ "week": 15,
+ "status": "live",
+ "missingGames": [
+  "ATL@WAS",
+  "BAL@PIT",
+  "CHI@BUF",
+  "CIN@CAR",
+  "CLE@NYG",
+  "DAL@LAR",
+  "DEN@LV",
+  "DET@MIN",
+  "IND@TEN",
+  "JAX@HOU",
+  "MIA@GB",
+  "NE@KC",
+  "NO@TB",
+  "NYJ@ARI",
+  "SEA@PHI"
+ ],
+ "diffLog": [
+  {
+   "at": "2026-12-18T15:45:09.308Z",
+   "kind": "live_vs_final",
+   "entries": [],
+   "note": "no live numbers were recorded for SF@LAC"
+  }
+ ],
+ "updatedAt": "2026-12-18T15:45:09.308Z",
+ "final": {
+  "season": 2026,
+  "week": 15,
+  "source": "final",
+  "computedAt": "2026-12-18T15:45:09.308Z",
+  "delayed": false,
+  "errors": [],
+  "games": [
+   {
+    "gameKey": "SF@LAC",
+    "sourceGameId": "2026_15_SF_LAC",
+    "home": "LAC",
+    "away": "SF",
+    "homeScore": 21,
+    "awayScore": 31,
+    "status": "final",
+    "gameDate": "2026-12-17"
+   }
+  ],
+  "players": {
+   "nflverse:00-0040666": {
+    "key": "nflverse:00-0040666",
+    "name": "Omarion Hampton",
+    "position": "RB",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 6,
+    "stats": {
+     "rushYds": 44,
+     "recYds": 22,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0036355": {
+    "key": "nflverse:00-0036355",
+    "name": "Justin Herbert",
+    "position": "QB",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 21,
+    "stats": {
+     "passYds": 291,
+     "rushYds": 8,
+     "passTdLengths": [
+      1,
+      14
+     ],
+     "twoPtPasses": 1
+    }
+   },
+   "nflverse:00-0033885": {
+    "key": "nflverse:00-0033885",
+    "name": "David Njoku",
+    "position": "TE",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 8,
+    "stats": {
+     "recYds": 48,
+     "receptions": 4,
+     "twoPtReceptions": 1
+    }
+   },
+   "nflverse:00-0038544": {
+    "key": "nflverse:00-0038544",
+    "name": "Quentin Johnston",
+    "position": "WR",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 5,
+    "stats": {
+     "recYds": 62,
+     "receptions": 6
+    }
+   },
+   "nflverse:00-0037834": {
+    "key": "nflverse:00-0037834",
+    "name": "Brock Purdy",
+    "position": "QB",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 28,
+    "stats": {
+     "passYds": 327,
+     "rushYds": 15,
+     "interceptionsThrown": 1,
+     "passTdLengths": [
+      50,
+      6,
+      6
+     ]
+    }
+   },
+   "nflverse:00-0035719": {
+    "key": "nflverse:00-0035719",
+    "name": "Deebo Samuel Sr.",
+    "position": "WR",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 4,
+    "stats": {
+     "rushYds": 4,
+     "recYds": 51,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0031408": {
+    "key": "nflverse:00-0031408",
+    "name": "Mike Evans",
+    "position": "WR",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 8.5,
+    "stats": {
+     "recYds": 106,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0033280": {
+    "key": "nflverse:00-0033280",
+    "name": "Christian McCaffrey",
+    "position": "RB",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 23.5,
+    "stats": {
+     "rushYds": 39,
+     "recYds": 113,
+     "receptions": 7,
+     "recTdLengths": [
+      50
+     ]
+    }
+   },
+   "nflverse:00-0040184": {
+    "key": "nflverse:00-0040184",
+    "name": "KeAndre Lambert-Smith",
+    "position": "WR",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 0.5,
+    "stats": {
+     "recYds": 20,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038046": {
+    "key": "nflverse:00-0038046",
+    "name": "Charlie Kolar",
+    "position": "TE",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 15,
+    "stats": {
+     "recYds": 52,
+     "receptions": 5,
+     "recTdLengths": [
+      1
+     ]
+    }
+   },
+   "nflverse:00-0033288": {
+    "key": "nflverse:00-0033288",
+    "name": "George Kittle",
+    "position": "TE",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 12,
+    "stats": {
+     "recYds": 38,
+     "receptions": 4,
+     "recTdLengths": [
+      6
+     ]
+    }
+   },
+   "nflverse:00-0041052": {
+    "key": "nflverse:00-0041052",
+    "name": "Kaelon Black",
+    "position": "RB",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 8,
+    "stats": {
+     "rushYds": 31,
+     "rushTdLengths": [
+      8
+     ]
+    }
+   },
+   "nflverse:00-0030279": {
+    "key": "nflverse:00-0030279",
+    "name": "Keenan Allen",
+    "position": "WR",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 1,
+    "stats": {
+     "recYds": 13,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040189": {
+    "key": "nflverse:00-0040189",
+    "name": "Oronde Gadsden II",
+    "position": "TE",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 2,
+    "stats": {
+     "recYds": 7,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0029892": {
+    "key": "nflverse:00-0029892",
+    "name": "Kyle Juszczyk",
+    "position": "RB",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 7,
+    "stats": {
+     "recYds": 6,
+     "receptions": 2,
+     "recTdLengths": [
+      6
+     ]
+    }
+   },
+   "nflverse:00-0032775": {
+    "key": "nflverse:00-0032775",
+    "name": "Demarcus Robinson",
+    "position": "WR",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0039915": {
+    "key": "nflverse:00-0039915",
+    "name": "Ladd McConkey",
+    "position": "WR",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 2.5,
+    "stats": {
+     "recYds": 33,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0038454": {
+    "key": "nflverse:00-0038454",
+    "name": "Keaton Mitchell",
+    "position": "RB",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 6,
+     "recYds": 3,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038573": {
+    "key": "nflverse:00-0038573",
+    "name": "Derius Davis",
+    "position": "WR",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 9,
+    "stats": {
+     "recYds": 44,
+     "receptions": 4,
+     "recTdLengths": [
+      14
+     ]
+    }
+   },
+   "nflverse:00-0040172": {
+    "key": "nflverse:00-0040172",
+    "name": "Jordan Watkins",
+    "position": "WR",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 0,
+    "stats": {
+     "rushYds": 14
+    }
+   },
+   "nflverse:00-0040177": {
+    "key": "nflverse:00-0040177",
+    "name": "Jordan James",
+    "position": "RB",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 0,
+    "stats": {
+     "rushYds": 20
+    }
+   },
+   "nflverse:00-0036972": {
+    "key": "nflverse:00-0036972",
+    "name": "Mac Jones",
+    "position": "QB",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 0,
+    "stats": {
+     "rushYds": -2
+    }
+   },
+   "nflverse:00-0034173": {
+    "key": "nflverse:00-0034173",
+    "name": "Eddy Pineiro",
+    "position": "K",
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 7,
+    "stats": {
+     "extraPoints": 4,
+     "fgMadeLengths": [
+      25
+     ]
+    }
+   },
+   "nflverse:00-0037224": {
+    "key": "nflverse:00-0037224",
+    "name": "Cameron Dicker",
+    "position": "K",
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 1,
+    "stats": {
+     "extraPoints": 1
+    }
+   }
+  },
+  "defenses": {
+   "LAC": {
+    "team": "LAC",
+    "gameKey": "SF@LAC",
+    "points": 13,
+    "stats": {
+     "opponentPoints": 31,
+     "offensiveTdsAllowed": 4,
+     "passYdsAllowed": 313,
+     "rushYdsAllowed": 121,
+     "sacks": 2,
+     "interceptions": 1,
+     "fumbleRecoveries": 1,
+     "blockedFgs": 1,
+     "blockedFgTds": 1
+    }
+   },
+   "SF": {
+    "team": "SF",
+    "gameKey": "SF@LAC",
+    "points": 14,
+    "stats": {
+     "opponentPoints": 21,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 261,
+     "rushYdsAllowed": 58,
+     "sacks": 4,
+     "fumbleRecoveries": 2
+    }
+   }
+  },
+  "unmatched": [],
+  "warnings": []
+ },
+ "autoFinalizeAt": "2026-12-23T04:00:00.000Z"
+}
