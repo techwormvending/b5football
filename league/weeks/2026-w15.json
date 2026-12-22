@@ -1,10 +1,8 @@
 {
  "season": 2026,
  "week": 15,
- "status": "live",
- "missingGames": [
-  "NE@KC"
- ],
+ "status": "pending_review",
+ "missingGames": [],
  "diffLog": [
   {
    "at": "2026-12-18T15:45:09.308Z",
@@ -23,14 +21,20 @@
    "kind": "live_vs_final",
    "entries": [],
    "note": "no live numbers were recorded for ATL@WAS, BAL@PIT, CIN@CAR, CLE@NYG, DAL@LAR, DEN@LV, DET@MIN, IND@TEN, JAX@HOU, MIA@GB, NO@TB, NYJ@ARI"
+  },
+  {
+   "at": "2026-12-22T16:43:42.622Z",
+   "kind": "live_vs_final",
+   "entries": [],
+   "note": "no live numbers were recorded for NE@KC"
   }
  ],
- "updatedAt": "2026-12-21T18:55:17.569Z",
+ "updatedAt": "2026-12-22T16:43:42.622Z",
  "final": {
   "season": 2026,
   "week": 15,
   "source": "final",
-  "computedAt": "2026-12-21T18:55:17.569Z",
+  "computedAt": "2026-12-22T16:43:42.622Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -143,6 +147,16 @@
     "awayScore": 7,
     "status": "final",
     "gameDate": "2026-12-20"
+   },
+   {
+    "gameKey": "NE@KC",
+    "sourceGameId": "2026_15_NE_KC",
+    "home": "KC",
+    "away": "NE",
+    "homeScore": 20,
+    "awayScore": 23,
+    "status": "final",
+    "gameDate": "2026-12-21"
    },
    {
     "gameKey": "NO@TB",
@@ -3172,6 +3186,282 @@
      "extraPoints": 1
     }
    },
+   "nflverse:00-0038134": {
+    "key": "nflverse:00-0038134",
+    "name": "Kenneth Walker III",
+    "position": "RB",
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 20.5,
+    "stats": {
+     "rushYds": 113,
+     "recYds": 5,
+     "receptions": 1,
+     "rushTdLengths": [
+      2,
+      10
+     ]
+    }
+   },
+   "nflverse:00-0033873": {
+    "key": "nflverse:00-0033873",
+    "name": "Patrick Mahomes",
+    "position": "QB",
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 2,
+    "stats": {
+     "passYds": 109,
+     "rushYds": 21
+    }
+   },
+   "nflverse:00-0038997": {
+    "key": "nflverse:00-0038997",
+    "name": "Josh Downs",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 0.5,
+    "stats": {
+     "recYds": 6,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0030506": {
+    "key": "nflverse:00-0030506",
+    "name": "Travis Kelce",
+    "position": "TE",
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 9,
+    "stats": {
+     "recYds": 62,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0040131": {
+    "key": "nflverse:00-0040131",
+    "name": "Kyle Williams",
+    "position": "WR",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 11,
+     "recYds": 12,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036875": {
+    "key": "nflverse:00-0036875",
+    "name": "Rhamondre Stevenson",
+    "position": "RB",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 10,
+    "stats": {
+     "rushYds": 81,
+     "recYds": 43,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0038476": {
+    "key": "nflverse:00-0038476",
+    "name": "Tommy DeVito",
+    "position": "QB",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 21,
+    "stats": {
+     "passYds": 255,
+     "rushYds": 2,
+     "passTdLengths": [
+      49,
+      9
+     ]
+    }
+   },
+   "nflverse:00-0041395": {
+    "key": "nflverse:00-0041395",
+    "name": "Eli Raridon",
+    "position": "TE",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 19,
+    "stats": {
+     "recYds": 75,
+     "receptions": 3,
+     "recTdLengths": [
+      49
+     ]
+    }
+   },
+   "nflverse:00-0033090": {
+    "key": "nflverse:00-0033090",
+    "name": "Hunter Henry",
+    "position": "TE",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 13,
+    "stats": {
+     "recYds": 40,
+     "receptions": 5,
+     "recTdLengths": [
+      9
+     ]
+    }
+   },
+   "nflverse:00-0040890": {
+    "key": "nflverse:00-0040890",
+    "name": "Cyrus Allen",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 6,
+     "recYds": 9,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0033555": {
+    "key": "nflverse:00-0033555",
+    "name": "Mack Hollins",
+    "position": "WR",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 3.5,
+    "stats": {
+     "rushYds": -1,
+     "recYds": 33,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0037816": {
+    "key": "nflverse:00-0037816",
+    "name": "Romeo Doubs",
+    "position": "WR",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 2.5,
+    "stats": {
+     "recYds": 27,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0041013": {
+    "key": "nflverse:00-0041013",
+    "name": "Emmett Johnson",
+    "position": "RB",
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 0,
+    "stats": {
+     "rushYds": 19
+    }
+   },
+   "nflverse:00-0039067": {
+    "key": "nflverse:00-0039067",
+    "name": "Rashee Rice",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 1,
+    "stats": {
+     "recYds": 7,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040556": {
+    "key": "nflverse:00-0040556",
+    "name": "Corey Kiner",
+    "position": "RB",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 0,
+    "stats": {
+     "rushYds": 22
+    }
+   },
+   "nflverse:00-0036637": {
+    "key": "nflverse:00-0036637",
+    "name": "Noah Gray",
+    "position": "TE",
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 3,
+    "stats": {
+     "recYds": 10,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039894": {
+    "key": "nflverse:00-0039894",
+    "name": "Xavier Worthy",
+    "position": "WR",
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 0.5,
+    "stats": {
+     "rushYds": 2,
+     "recYds": 10,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0040568": {
+    "key": "nflverse:00-0040568",
+    "name": "Lan Larison",
+    "position": "RB",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 0,
+    "stats": {
+     "rushYds": 2
+    }
+   },
+   "nflverse:00-0038621": {
+    "key": "nflverse:00-0038621",
+    "name": "DeMario Douglas",
+    "position": "WR",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 2,
+    "stats": {
+     "recYds": 25,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0040200": {
+    "key": "nflverse:00-0040200",
+    "name": "Andy Borregales",
+    "position": "K",
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 15.6,
+    "stats": {
+     "extraPoints": 2,
+     "fgMadeLengths": [
+      45,
+      35,
+      56
+     ]
+    }
+   },
+   "nflverse:00-0029597": {
+    "key": "nflverse:00-0029597",
+    "name": "Justin Tucker",
+    "position": "K",
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 9.8,
+    "stats": {
+     "extraPoints": 2,
+     "fgMadeLengths": [
+      27,
+      48
+     ]
+    }
+   },
    "nflverse:00-0039376": {
     "key": "nflverse:00-0039376",
     "name": "Spencer Rattler",
@@ -4697,6 +4987,31 @@
      "offensiveTdsAllowed": 4,
      "passYdsAllowed": 217,
      "rushYdsAllowed": 163,
+     "sacks": 2
+    }
+   },
+   "KC": {
+    "team": "KC",
+    "gameKey": "NE@KC",
+    "points": 6,
+    "stats": {
+     "opponentPoints": 23,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 219,
+     "rushYdsAllowed": 117,
+     "sacks": 4,
+     "fumbleRecoveries": 1
+    }
+   },
+   "NE": {
+    "team": "NE",
+    "gameKey": "NE@KC",
+    "points": 8,
+    "stats": {
+     "opponentPoints": 20,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 104,
+     "rushYdsAllowed": 161,
      "sacks": 2
     }
    },
