@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "status": "pending_review",
+ "status": "final",
  "missingGames": [],
  "diffLog": [
   {
@@ -29,12 +29,12 @@
    "note": "no live numbers were recorded for NE@KC"
   }
  ],
- "updatedAt": "2026-12-22T16:43:42.622Z",
+ "updatedAt": "2026-12-23T16:36:07.182Z",
  "final": {
   "season": 2026,
   "week": 15,
   "source": "final",
-  "computedAt": "2026-12-22T16:43:42.622Z",
+  "computedAt": "2026-12-23T16:36:07.182Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -5129,5 +5129,7 @@
   "unmatched": [],
   "warnings": []
  },
- "autoFinalizeAt": "2026-12-23T04:00:00.000Z"
+ "autoFinalizeAt": "2026-12-23T04:00:00.000Z",
+ "finalizedAt": "2026-12-23T16:36:07.182Z",
+ "finalizedBy": "auto"
 }
