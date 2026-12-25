@@ -1,0 +1,314 @@
+{
+ "season": 2026,
+ "week": 16,
+ "status": "live",
+ "missingGames": [
+  "ARI@NO",
+  "BUF@DEN",
+  "CAR@PIT",
+  "CIN@IND",
+  "CLE@BAL",
+  "GB@CHI",
+  "JAX@DAL",
+  "LAC@MIA",
+  "LAR@SEA",
+  "NE@NYJ",
+  "NYG@DET",
+  "SF@KC",
+  "TB@ATL",
+  "TEN@LV",
+  "WAS@MIN"
+ ],
+ "diffLog": [
+  {
+   "at": "2026-12-25T16:33:55.926Z",
+   "kind": "live_vs_final",
+   "entries": [],
+   "note": "no live numbers were recorded for HOU@PHI"
+  }
+ ],
+ "updatedAt": "2026-12-25T16:33:55.926Z",
+ "final": {
+  "season": 2026,
+  "week": 16,
+  "source": "final",
+  "computedAt": "2026-12-25T16:33:55.926Z",
+  "delayed": false,
+  "errors": [],
+  "games": [
+   {
+    "gameKey": "HOU@PHI",
+    "sourceGameId": "2026_16_HOU_PHI",
+    "home": "PHI",
+    "away": "HOU",
+    "homeScore": 13,
+    "awayScore": 17,
+    "status": "final",
+    "gameDate": "2026-12-24"
+   }
+  ],
+  "players": {
+   "nflverse:00-0038555": {
+    "key": "nflverse:00-0038555",
+    "name": "Tank Bigsby",
+    "position": "RB",
+    "team": "PHI",
+    "gameKey": "HOU@PHI",
+    "points": 12,
+    "stats": {
+     "rushYds": 69,
+     "recYds": -12,
+     "receptions": 2,
+     "rushTdLengths": [
+      19
+     ]
+    }
+   },
+   "nflverse:00-0038400": {
+    "key": "nflverse:00-0038400",
+    "name": "Tanner McKee",
+    "position": "QB",
+    "team": "PHI",
+    "gameKey": "HOU@PHI",
+    "points": 2,
+    "stats": {
+     "passYds": 119,
+     "rushYds": 5
+    }
+   },
+   "nflverse:00-0040583": {
+    "key": "nflverse:00-0040583",
+    "name": "Woody Marks",
+    "position": "RB",
+    "team": "HOU",
+    "gameKey": "HOU@PHI",
+    "points": 7,
+    "stats": {
+     "rushYds": 68,
+     "recYds": 11,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039163": {
+    "key": "nflverse:00-0039163",
+    "name": "C.J. Stroud",
+    "position": "QB",
+    "team": "HOU",
+    "gameKey": "HOU@PHI",
+    "points": 14,
+    "stats": {
+     "passYds": 114,
+     "rushYds": 15,
+     "passTdLengths": [
+      16,
+      29
+     ]
+    }
+   },
+   "nflverse:00-0039849": {
+    "key": "nflverse:00-0039849",
+    "name": "Marvin Harrison Jr.",
+    "position": "WR",
+    "team": "HOU",
+    "gameKey": "HOU@PHI",
+    "points": 11,
+    "stats": {
+     "recYds": 66,
+     "receptions": 6,
+     "recTdLengths": [
+      29
+     ]
+    }
+   },
+   "nflverse:00-0038705": {
+    "key": "nflverse:00-0038705",
+    "name": "Emari Demercado",
+    "position": "RB",
+    "team": "HOU",
+    "gameKey": "HOU@PHI",
+    "points": 4.5,
+    "stats": {
+     "rushYds": 54,
+     "recYds": 8,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0036554": {
+    "key": "nflverse:00-0036554",
+    "name": "Nico Collins",
+    "position": "WR",
+    "team": "HOU",
+    "gameKey": "HOU@PHI",
+    "points": 1.5,
+    "stats": {
+     "rushYds": 5,
+     "recYds": 8,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0040867": {
+    "key": "nflverse:00-0040867",
+    "name": "Makai Lemon",
+    "position": "WR",
+    "team": "PHI",
+    "gameKey": "HOU@PHI",
+    "points": 3,
+    "stats": {
+     "recYds": 34,
+     "receptions": 4
+    }
+   },
+   "nflverse:00-0041483": {
+    "key": "nflverse:00-0041483",
+    "name": "Eli Stowers",
+    "position": "TE",
+    "team": "PHI",
+    "gameKey": "HOU@PHI",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0034981": {
+    "key": "nflverse:00-0034981",
+    "name": "Foster Moreau",
+    "position": "TE",
+    "team": "HOU",
+    "gameKey": "HOU@PHI",
+    "points": 9,
+    "stats": {
+     "recYds": 16,
+     "receptions": 1,
+     "recTdLengths": [
+      16
+     ]
+    }
+   },
+   "nflverse:00-0036912": {
+    "key": "nflverse:00-0036912",
+    "name": "DeVonta Smith",
+    "position": "WR",
+    "team": "PHI",
+    "gameKey": "HOU@PHI",
+    "points": 2.5,
+    "stats": {
+     "recYds": 44,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0038618": {
+    "key": "nflverse:00-0038618",
+    "name": "Xavier Hutchinson",
+    "position": "WR",
+    "team": "HOU",
+    "gameKey": "HOU@PHI",
+    "points": 1.5,
+    "stats": {
+     "recYds": 5,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0036265": {
+    "key": "nflverse:00-0036265",
+    "name": "AJ Dillon",
+    "position": "RB",
+    "team": "PHI",
+    "gameKey": "HOU@PHI",
+    "points": 5,
+    "stats": {
+     "rushYds": 44,
+     "recYds": 14,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0036980": {
+    "key": "nflverse:00-0036980",
+    "name": "Elijah Moore",
+    "position": "WR",
+    "team": "PHI",
+    "gameKey": "HOU@PHI",
+    "points": 0,
+    "stats": {
+     "rushYds": -2
+    }
+   },
+   "nflverse:00-0034351": {
+    "key": "nflverse:00-0034351",
+    "name": "Dallas Goedert",
+    "position": "TE",
+    "team": "PHI",
+    "gameKey": "HOU@PHI",
+    "points": 5,
+    "stats": {
+     "recYds": 39,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0034383": {
+    "key": "nflverse:00-0034383",
+    "name": "Dalton Schultz",
+    "position": "TE",
+    "team": "HOU",
+    "gameKey": "HOU@PHI",
+    "points": 0,
+    "stats": {}
+   },
+   "nflverse:00-0032726": {
+    "key": "nflverse:00-0032726",
+    "name": "Ka'imi Fairbairn",
+    "position": "K",
+    "team": "HOU",
+    "gameKey": "HOU@PHI",
+    "points": 6.2,
+    "stats": {
+     "extraPoints": 2,
+     "fgMadeLengths": [
+      42
+     ]
+    }
+   },
+   "nflverse:00-0033787": {
+    "key": "nflverse:00-0033787",
+    "name": "Jake Elliott",
+    "position": "K",
+    "team": "PHI",
+    "gameKey": "HOU@PHI",
+    "points": 9.6,
+    "stats": {
+     "extraPoints": 1,
+     "fgMadeLengths": [
+      41,
+      45
+     ]
+    }
+   }
+  },
+  "defenses": {
+   "PHI": {
+    "team": "PHI",
+    "gameKey": "HOU@PHI",
+    "points": 6,
+    "stats": {
+     "opponentPoints": 17,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 114,
+     "rushYdsAllowed": 142
+    }
+   },
+   "HOU": {
+    "team": "HOU",
+    "gameKey": "HOU@PHI",
+    "points": 11,
+    "stats": {
+     "opponentPoints": 13,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 101,
+     "rushYdsAllowed": 116,
+     "sacks": 3,
+     "fumbleRecoveries": 1
+    }
+   }
+  },
+  "unmatched": [],
+  "warnings": []
+ },
+ "autoFinalizeAt": "2026-12-30T04:00:00.000Z"
+}
