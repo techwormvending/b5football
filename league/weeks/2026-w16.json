@@ -1,10 +1,8 @@
 {
  "season": 2026,
  "week": 16,
- "status": "live",
- "missingGames": [
-  "NYG@DET"
- ],
+ "status": "pending_review",
+ "missingGames": [],
  "diffLog": [
   {
    "at": "2026-12-25T16:33:55.926Z",
@@ -29,14 +27,20 @@
    "kind": "live_vs_final",
    "entries": [],
    "note": "no live numbers were recorded for ARI@NO, CAR@PIT, CLE@BAL, JAX@DAL, LAC@MIA, NE@NYJ, SF@KC, TB@ATL, TEN@LV"
+  },
+  {
+   "at": "2026-12-29T17:14:15.574Z",
+   "kind": "live_vs_final",
+   "entries": [],
+   "note": "no live numbers were recorded for NYG@DET"
   }
  ],
- "updatedAt": "2026-12-28T19:59:46.516Z",
+ "updatedAt": "2026-12-29T17:14:15.574Z",
  "final": {
   "season": 2026,
   "week": 16,
   "source": "final",
-  "computedAt": "2026-12-28T19:59:46.516Z",
+  "computedAt": "2026-12-29T17:14:15.574Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -149,6 +153,16 @@
     "awayScore": 0,
     "status": "final",
     "gameDate": "2026-12-27"
+   },
+   {
+    "gameKey": "NYG@DET",
+    "sourceGameId": "2026_16_NYG_DET",
+    "home": "DET",
+    "away": "NYG",
+    "homeScore": 17,
+    "awayScore": 10,
+    "status": "final",
+    "gameDate": "2026-12-28"
    },
    {
     "gameKey": "SF@KC",
@@ -3237,6 +3251,279 @@
      ]
     }
    },
+   "nflverse:00-0040715": {
+    "key": "nflverse:00-0040715",
+    "name": "Cam Skattebo",
+    "position": "RB",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 1,
+    "stats": {
+     "rushYds": 16,
+     "recYds": 7,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039384": {
+    "key": "nflverse:00-0039384",
+    "name": "Tyrone Tracy Jr.",
+    "position": "RB",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 3,
+    "stats": {
+     "rushYds": 34,
+     "recYds": 14,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0039923": {
+    "key": "nflverse:00-0039923",
+    "name": "J.J. McCarthy",
+    "position": "QB",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 11,
+    "stats": {
+     "passYds": 182,
+     "rushYds": 5,
+     "passTdLengths": [
+      40
+     ]
+    }
+   },
+   "nflverse:00-0033106": {
+    "key": "nflverse:00-0033106",
+    "name": "Jared Goff",
+    "position": "QB",
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 13,
+    "stats": {
+     "passYds": 275,
+     "passTdLengths": [
+      4
+     ]
+    }
+   },
+   "nflverse:00-0037240": {
+    "key": "nflverse:00-0037240",
+    "name": "Jameson Williams",
+    "position": "WR",
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 9,
+    "stats": {
+     "rushYds": 6,
+     "recYds": 94,
+     "receptions": 6
+    }
+   },
+   "nflverse:00-0039139": {
+    "key": "nflverse:00-0039139",
+    "name": "Jahmyr Gibbs",
+    "position": "RB",
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 23,
+    "stats": {
+     "rushYds": 94,
+     "recYds": 10,
+     "receptions": 4,
+     "recTdLengths": [
+      4
+     ],
+     "rushTdLengths": [
+      20
+     ]
+    }
+   },
+   "nflverse:00-0036963": {
+    "key": "nflverse:00-0036963",
+    "name": "Amon-Ra St. Brown",
+    "position": "WR",
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 8.5,
+    "stats": {
+     "recYds": 104,
+     "receptions": 5
+    }
+   },
+   "nflverse:00-0039065": {
+    "key": "nflverse:00-0039065",
+    "name": "Sam LaPorta",
+    "position": "TE",
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 5,
+    "stats": {
+     "recYds": 25,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0039364": {
+    "key": "nflverse:00-0039364",
+    "name": "Sione Vaki",
+    "position": "RB",
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 3.5,
+    "stats": {
+     "rushYds": 10,
+     "recYds": 17,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0039337": {
+    "key": "nflverse:00-0039337",
+    "name": "Malik Nabers",
+    "position": "WR",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 2.5,
+    "stats": {
+     "rushYds": 2,
+     "recYds": 34,
+     "receptions": 3
+    }
+   },
+   "nflverse:00-0041042": {
+    "key": "nflverse:00-0041042",
+    "name": "Malachi Fields",
+    "position": "WR",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 0.5,
+    "stats": {
+     "recYds": 9,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0037838": {
+    "key": "nflverse:00-0037838",
+    "name": "Isaiah Likely",
+    "position": "TE",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 23,
+    "stats": {
+     "recYds": 96,
+     "receptions": 7,
+     "recTdLengths": [
+      40
+     ]
+    }
+   },
+   "nflverse:00-0038938": {
+    "key": "nflverse:00-0038938",
+    "name": "Jalin Hyatt",
+    "position": "WR",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 2,
+    "stats": {
+     "recYds": 45,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0038496": {
+    "key": "nflverse:00-0038496",
+    "name": "Xavier Gipson",
+    "position": "WR",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 0.5,
+    "stats": {
+     "recYds": 3,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0034418": {
+    "key": "nflverse:00-0034418",
+    "name": "Cedrick Wilson Jr.",
+    "position": "WR",
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 1,
+    "stats": {
+     "recYds": 22,
+     "receptions": 2
+    }
+   },
+   "nflverse:00-0035250": {
+    "key": "nflverse:00-0035250",
+    "name": "Devin Singletary",
+    "position": "RB",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 0,
+    "stats": {
+     "rushYds": 10
+    }
+   },
+   "nflverse:00-0036754": {
+    "key": "nflverse:00-0036754",
+    "name": "Brock Wright",
+    "position": "TE",
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 2,
+    "stats": {
+     "recYds": 3,
+     "receptions": 1
+    }
+   },
+   "nflverse:00-0038896": {
+    "key": "nflverse:00-0038896",
+    "name": "Jacob Saylors",
+    "position": "RB",
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 0,
+    "stats": {
+     "rushYds": 3
+    }
+   },
+   "nflverse:00-0031503": {
+    "key": "nflverse:00-0031503",
+    "name": "Jameis Winston",
+    "position": "QB",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 0,
+    "stats": {
+     "passYds": 26
+    }
+   },
+   "nflverse:00-0039172": {
+    "key": "nflverse:00-0039172",
+    "name": "Jake Bates",
+    "position": "K",
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 5.7,
+    "stats": {
+     "extraPoints": 2,
+     "fgMadeLengths": [
+      37
+     ]
+    }
+   },
+   "nflverse:00-0040530": {
+    "key": "nflverse:00-0040530",
+    "name": "Ben Sauls",
+    "position": "K",
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 5.4,
+    "stats": {
+     "extraPoints": 1,
+     "fgMadeLengths": [
+      44
+     ]
+    }
+   },
    "nflverse:00-0037834": {
     "key": "nflverse:00-0037834",
     "name": "Brock Purdy",
@@ -4556,6 +4843,31 @@
      "rushYdsAllowed": 181,
      "sacks": 2,
      "fumbleRecoveries": 1
+    }
+   },
+   "DET": {
+    "team": "DET",
+    "gameKey": "NYG@DET",
+    "points": 9,
+    "stats": {
+     "opponentPoints": 10,
+     "offensiveTdsAllowed": 1,
+     "passYdsAllowed": 189,
+     "rushYdsAllowed": 67,
+     "sacks": 2
+    }
+   },
+   "NYG": {
+    "team": "NYG",
+    "gameKey": "NYG@DET",
+    "points": 7,
+    "stats": {
+     "opponentPoints": 17,
+     "offensiveTdsAllowed": 2,
+     "passYdsAllowed": 240,
+     "rushYdsAllowed": 113,
+     "sacks": 3,
+     "fumbleRecoveries": 2
     }
    },
    "KC": {
