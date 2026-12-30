@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 16,
- "status": "pending_review",
+ "status": "final",
  "missingGames": [],
  "diffLog": [
   {
@@ -35,12 +35,12 @@
    "note": "no live numbers were recorded for NYG@DET"
   }
  ],
- "updatedAt": "2026-12-29T17:14:15.574Z",
+ "updatedAt": "2026-12-30T21:11:23.925Z",
  "final": {
   "season": 2026,
   "week": 16,
   "source": "final",
-  "computedAt": "2026-12-29T17:14:15.574Z",
+  "computedAt": "2026-12-30T21:11:23.925Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -4980,5 +4980,7 @@
   "unmatched": [],
   "warnings": []
  },
- "autoFinalizeAt": "2026-12-30T04:00:00.000Z"
+ "autoFinalizeAt": "2026-12-30T04:00:00.000Z",
+ "finalizedAt": "2026-12-30T21:11:23.925Z",
+ "finalizedBy": "auto"
 }
