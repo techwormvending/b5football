@@ -80,6 +80,37 @@ export function gamesFromRows(rows: Record<string, string>[], season: number): N
   return out;
 }
 
+/** Stored players holding an ESPN ID that the new list gives to someone else. nflverse replaces a temporary
+    player ID ("PRY456541") with the permanent one ("00-0040792"): the old row still has the ESPN ID, which is
+    unique, so the upsert fails until the old row lets go of it. */
+export function staleEspnHolders(stored: { id: string; espn_id: string | null }[], incoming: { id: string; espn_id: string | null }[]): string[] {
+  const owner = new Map(incoming.filter(p => p.espn_id).map(p => [p.espn_id!, p.id]));
+  return stored.filter(s => s.espn_id && owner.has(s.espn_id) && owner.get(s.espn_id) !== s.id).map(s => s.id);
+}
+
+/** Clear the ESPN ID on those stored players (run before the players upsert). Returns their ids. */
+export async function releaseEspnIds(
+  cfg: { url: string; serviceKey: string }, incoming: { id: string; espn_id: string | null }[], fetchImpl: typeof fetch = fetch, page = 1000
+): Promise<string[]> {
+  const base = cfg.url.replace(/\/+$/, "").replace(/\/rest\/v1$/, "");
+  const headers: Record<string, string> = { apikey: cfg.serviceKey, "Content-Type": "application/json", Prefer: "return=minimal" };
+  if (cfg.serviceKey.startsWith("eyJ")) headers.Authorization = `Bearer ${cfg.serviceKey}`;
+  const stored: { id: string; espn_id: string | null }[] = [];
+  for (let from = 0; ; from += page) {
+    const res = await fetchImpl(`${base}/rest/v1/nfl_players?select=id,espn_id&espn_id=not.is.null&order=id&limit=${page}&offset=${from}`, { headers });
+    if (!res.ok) throw new Error(`nfl_players read: HTTP ${res.status} ${(await res.text()).slice(0, 300)}`);
+    const rows = await res.json() as typeof stored;
+    stored.push(...rows);
+    if (rows.length < page) break;
+  }
+  const ids = staleEspnHolders(stored, incoming);
+  for (const id of ids) {
+    const res = await fetchImpl(`${base}/rest/v1/nfl_players?id=eq.${encodeURIComponent(id)}`, { method: "PATCH", headers, body: JSON.stringify({ espn_id: null }) });
+    if (!res.ok) throw new Error(`nfl_players release: HTTP ${res.status} ${(await res.text()).slice(0, 300)}`);
+  }
+  return ids;
+}
+
 /** Upsert rows into a table through the Data API as service_role, in batches. */
 export async function upsert(
   cfg: { url: string; serviceKey: string }, table: string, rows: object[], onConflict: string,

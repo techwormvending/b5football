@@ -22,7 +22,7 @@ test("live practice-draft check: every item passes and everything is rolled back
     insert into public.league_settings (id) values (true) on conflict do nothing;
     update public.league_settings set practice_video_url = 'https://scribehow.com/embed/How_to_Create_a_New_Practice_Draft_on_B5_Football__iD_l2TKMREOYcfUsx13N8w?as=video' where true;
   `);
-  const before = (await db.query<{ n: number }>(`select (select count(*) from public.drafts) + (select count(*) from auth.users) + (select count(*) from public.invites) as n`)).rows[0].n;
+  const before = (await db.query<{ n: number }>(`select (select count(*) from public.drafts) + (select count(*) from auth.users) + (select count(*) from public.invites) as n`)).rows[0]!.n;
   let msg = "";
   try { await db.exec(readFileSync("scripts/verify-practice.sql", "utf8")); } catch (e) { msg = (e as Error).message; }
   assert.match(msg, /B5VERIFY[\s\S]*B5VERIFY-END/, msg);
@@ -31,6 +31,6 @@ test("live practice-draft check: every item passes and everything is rolled back
   assert.ok(lines.length >= 40, `${lines.length} checks:\n${msg}`);
   assert.deepEqual(lines.filter(l => l.startsWith("FAIL")), [], msg);
   for (const item of ["1", "2", "3", "4", "5", "6", "7", "8"]) assert.ok(lines.some(l => l.includes(`[${item}]`)), `item ${item}`);
-  const after = (await db.query<{ n: number }>(`select (select count(*) from public.drafts) + (select count(*) from auth.users) + (select count(*) from public.invites) as n`)).rows[0].n;
+  const after = (await db.query<{ n: number }>(`select (select count(*) from public.drafts) + (select count(*) from auth.users) + (select count(*) from public.invites) as n`)).rows[0]!.n;
   assert.equal(after, before, "nothing kept");
 });

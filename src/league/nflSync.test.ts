@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { easternToIso, gamesFromRows, playersFromRows, upsert } from "./nflSync.ts";
+import { releaseEspnIds, staleEspnHolders, easternToIso, gamesFromRows, playersFromRows, upsert } from "./nflSync.ts";
 
 test("Eastern kickoff times convert to UTC across daylight saving", () => {
   assert.equal(easternToIso("2026-09-13", "13:00"), "2026-09-13T17:00:00.000Z");   // EDT, UTC-4
@@ -65,4 +65,20 @@ test("upsert batches through the Data API as service_role and reports failures",
   assert.match(h.Prefer!, /merge-duplicates/);
   const bad = (async () => new Response("nope", { status: 403 })) as unknown as typeof fetch;
   await assert.rejects(upsert({ url: "https://x.supabase.co", serviceKey: "eyJx" }, "nfl_players", [{}], "id", bad), /nfl_players: HTTP 403/);
+});
+
+test("a player whose temporary nflverse ID became permanent: the old row lets go of the ESPN ID first", async () => {
+  const stored = [{ id: "PRY456541", espn_id: "4878842" }, { id: "00-1", espn_id: "1" }, { id: "00-2", espn_id: null }];
+  const incoming = [{ id: "00-0040792", espn_id: "4878842" }, { id: "00-1", espn_id: "1" }, { id: "00-2", espn_id: null }];
+  assert.deepEqual(staleEspnHolders(stored, incoming), ["PRY456541"]);
+  assert.deepEqual(staleEspnHolders([{ id: "a", espn_id: "1" }, { id: "b", espn_id: "2" }], [{ id: "a", espn_id: "2" }, { id: "b", espn_id: "1" }]), ["a", "b"], "a swap");
+
+  const patched: string[] = [];
+  const fake = (async (u: string, init: RequestInit = {}) => {
+    if (init.method === "PATCH") { patched.push(`${u.split("?")[1]} ${init.body}`); return new Response(null, { status: 204 }); }
+    const from = Number(/offset=(\d+)/.exec(u)![1]);
+    return Response.json(stored.filter(s => s.espn_id).slice(from, from + 1));   // one row per page
+  }) as typeof fetch;
+  assert.deepEqual(await releaseEspnIds({ url: "https://x.supabase.co/rest/v1/", serviceKey: "k" }, incoming, fake, 1), ["PRY456541"]);
+  assert.deepEqual(patched, ['id=eq.PRY456541 {"espn_id":null}'], "only the old row");
 });

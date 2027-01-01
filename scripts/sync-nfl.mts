@@ -13,7 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { parseCsv } from "../src/ingest/csv.ts";
-import { gamesFromRows, playersFromRows, upsert } from "../src/league/nflSync.ts";
+import { gamesFromRows, playersFromRows, releaseEspnIds, upsert } from "../src/league/nflSync.ts";
 import { currentWeek, injuryRows } from "../src/league/injuries.ts";
 
 const PLAYERS_URL = "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv";
@@ -47,7 +47,16 @@ async function csv(name: string, src: string): Promise<Record<string, string>[]>
 const cfg = { url, serviceKey };
 const playerRows = await csv("players.csv", PLAYERS_URL);
 const players = playersFromRows(playerRows, season);
-log(`nfl_players: ${await upsert(cfg, "nfl_players", players.map(p => ({ ...p, updated_at: now.toISOString() })), "id")} upserted`);
+// A problem with the players must not stop the kickoff times (lineup locks, live scoring) and injuries below:
+// report it, carry on, and fail the run at the end.
+try {
+  const released = await releaseEspnIds(cfg, players);
+  if (released.length) log(`nfl_players: ESPN ID moved to a new player ID; cleared on ${released.join(", ")}`);
+  log(`nfl_players: ${await upsert(cfg, "nfl_players", players.map(p => ({ ...p, updated_at: now.toISOString() })), "id")} upserted`);
+} catch (err) {
+  console.error(`::error::${(err as Error).message}`);
+  process.exitCode = 1;
+}
 
 const gameRows = await csv("games.csv", GAMES_URL);
 for (const s of [season, season + 1]) {
