@@ -25,6 +25,9 @@ on:
       through_week:
         description: "Finalize weeks 1 through this week (blank = current)"
         required: false
+      rescore_reason:
+        description: "Rescore LOCKED weeks too, and why (blank = leave locked weeks alone)"
+        required: false
 
 permissions:
   contents: write            # push to the league-data branch
@@ -65,6 +68,7 @@ jobs:
           AUTO_FINALIZE: ${{ vars.AUTO_FINALIZE || '2@23' }}
           SEASON: ${{ inputs.season }}
           THROUGH_WEEK: ${{ inputs.through_week }}
+          RESCORE_REASON: ${{ inputs.rescore_reason }}
         run: node scripts/finalize.mts $SEASON $THROUGH_WEEK
 
       # NFL players and schedule (kickoff times) for lineups: the database locks each

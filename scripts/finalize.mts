@@ -5,9 +5,11 @@
 
    Usage:  node scripts/finalize.mts                     current season/week from ESPN
            node scripts/finalize.mts <season> <throughWeek>
-   Env:    B5_DATA (default data/league), B5_CACHE (default .cache/),
+   Env:    RESCORE_REASON="<why>" rescores locked weeks too (they stay locked; audited),
+           B5_DATA (default data/league), B5_CACHE (default .cache/),
            AUTO_FINALIZE=off | "<weekday 0-6>@<hour 0-23>" (US Eastern; default 2@23 = Tue 11 PM) */
 
+import os from "node:os";
 import path from "node:path";
 import { nflverseProvider } from "../src/ingest/nflverse.ts";
 import { espnLiveSource } from "../src/ingest/espn.ts";
@@ -54,7 +56,8 @@ const finalizer = createFinalizer({
   log
 }, { autoFinalize });
 
-const results = await finalizer.runNightly(season, through);
+const reason = process.env.RESCORE_REASON?.trim();
+const results = await finalizer.runNightly(season, through, reason ? { actor: process.env.B5_ACTOR || os.userInfo().username, reason } : undefined);
 const errors = results.filter(r => r.action === "error");
 for (const e of errors) log(`ERROR ${e.season} wk ${e.week}: ${e.message}`);
 log(`done: ${results.map(r => `wk${r.week}=${r.action}`).join(" ")}`);

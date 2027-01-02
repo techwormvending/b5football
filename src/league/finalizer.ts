@@ -12,7 +12,7 @@
    The commissioner can confirm (only once every game is in, unless forced)
    or reopen a week; both are written to the audit log. */
 
-import type { Crosswalk } from "../ingest/crosswalk.ts";
+import { CANONICAL, type Crosswalk } from "../ingest/crosswalk.ts";
 import type { FinalStatsSource } from "../ingest/types.ts";
 import { diffSnapshots, gameKey, scoreWeek, type DiffEntry, type WeekSnapshot } from "./scores.ts";
 import type { ScoreStore, WeekRecord, WeekStatus } from "./store.ts";
@@ -60,10 +60,17 @@ function restrict(s: WeekSnapshot | undefined, keys: Set<string>): WeekSnapshot 
   return { ...s, games: s.games.filter(g => keys.has(g.gameKey)), players: pick(s.players), defenses: pick(s.defenses) };
 }
 
+/** A locked week keeps the position each player was scored at: nflverse relabels players later
+    (a WR listed as a TE months on), which must not change old scores. */
+function positionsAsLocked(cw: Crosswalk, was: WeekSnapshot | undefined): Crosswalk {
+  const id = (gsis: string) => was?.players[`${CANONICAL}:${gsis}`]?.position;
+  return { fromEspn: e => cw.fromEspn(e), size: cw.size, player: g => { const p = cw.player(g), position = id(g); return p && position ? { ...p, position } : p; } };
+}
+
 export interface FinalizeResult {
   season: number;
   week: number;
-  action: "skipped_locked" | "no_data" | "updated" | "auto_finalized" | "error";
+  action: "skipped_locked" | "no_data" | "updated" | "auto_finalized" | "rescored" | "error";
   status?: WeekStatus;
   liveVsFinal: number;
   corrections: number;
@@ -88,10 +95,14 @@ export function createFinalizer(deps: FinalizerDeps, config: Partial<FinalizeCon
   const log = deps.log ?? (() => {});
   const blank = (season: number, week: number): WeekRecord => ({ season, week, status: "live", missingGames: [], diffLog: [], updatedAt: new Date(now()).toISOString() });
 
-  async function finalizeWeek(season: number, week: number): Promise<FinalizeResult> {
+  /** `rescore` recomputes a locked week too (e.g. after a scoring bug is fixed). It stays locked;
+      the changes are logged as corrections and the run is audited with its reason. */
+  async function finalizeWeek(season: number, week: number, rescore?: { actor: string; reason: string }): Promise<FinalizeResult> {
+    if (rescore && !rescore.reason.trim()) throw new Error("A reason is required to rescore locked weeks.");
     const base = { season, week, liveVsFinal: 0, corrections: 0, missingGames: [] as string[] };
     const rec = (await deps.store.getWeek(season, week)) ?? blank(season, week);
-    if (rec.status === "final") return { ...base, action: "skipped_locked", status: "final" };
+    const locked = rec.status === "final";
+    if (locked && !rescore) return { ...base, action: "skipped_locked", status: "final" };
 
     let games;
     try { games = await deps.final.week(season, week); }
@@ -100,7 +111,7 @@ export function createFinalizer(deps: FinalizerDeps, config: Partial<FinalizeCon
 
     const at = new Date(now()).toISOString();
     const live = await deps.store.getLive(season, week);
-    const finalSnap = scoreWeek(games, { season, week, source: "final", cw: deps.crosswalk, computedAt: at });
+    const finalSnap = scoreWeek(games, { season, week, source: "final", cw: locked ? positionsAsLocked(deps.crosswalk, rec.final) : deps.crosswalk, computedAt: at });
 
     // Games newly in nflverse are compared with the live numbers; games already finalized
     // earlier are compared with the previous final (= NFL stat corrections).
@@ -131,6 +142,15 @@ export function createFinalizer(deps: FinalizerDeps, config: Partial<FinalizeCon
     }
     const scheduled = new Set([...sched.map(g => g.gameKey), ...(live?.games ?? []).map(g => g.gameKey)]);
     const missing = [...scheduled].filter(k => !nowKeys.has(k)).sort();
+    if (locked) {
+      const gone = [...before].filter(k => !nowKeys.has(k));
+      if (missing.length || gone.length) return { ...base, action: "error", status: "final", missingGames: missing, message: `locked week not rescored, nflverse is missing ${[...new Set([...missing, ...gone])].join(", ")}` };
+      rec.final = finalSnap; rec.updatedAt = at;
+      await deps.store.putWeek(rec);
+      await deps.store.audit({ at, actor: rescore!.actor, action: "rescore_week", season, week, details: { reason: rescore!.reason, corrections: corrections.length } });
+      log(`${season} wk ${week}: rescored (still final), ${corrections.length} corrections`);
+      return { ...base, action: "rescored", status: "final", corrections: corrections.length };
+    }
     // Last game of the week: schedule or live kickoff times, else nflverse game dates (noon ET as a stand-in).
     let kickoffs = [...sched.map(g => g.kickoff), ...(live?.games ?? []).map(g => g.kickoff)].filter((k): k is string => !!k).map(Date.parse);
     if (!kickoffs.length) kickoffs = finalSnap.games.map(g => g.gameDate).filter((d): d is string => !!d && /^\d{4}-\d{2}-\d{2}$/.test(d))
@@ -154,10 +174,10 @@ export function createFinalizer(deps: FinalizerDeps, config: Partial<FinalizeCon
     return { season, week, action, status: rec.status, liveVsFinal: liveVsFinal.length, corrections: corrections.length, missingGames: missing };
   }
 
-  /** Nightly job: every week from 1 through `throughWeek` that isn't locked. */
-  async function runNightly(season: number, throughWeek: number): Promise<FinalizeResult[]> {
+  /** Nightly job: every week from 1 through `throughWeek` that isn't locked (with `rescore`, locked ones too). */
+  async function runNightly(season: number, throughWeek: number, rescore?: { actor: string; reason: string }): Promise<FinalizeResult[]> {
     const out: FinalizeResult[] = [];
-    for (let w = 1; w <= throughWeek; w++) out.push(await finalizeWeek(season, w));
+    for (let w = 1; w <= throughWeek; w++) out.push(await finalizeWeek(season, w, rescore));
     return out;
   }
 

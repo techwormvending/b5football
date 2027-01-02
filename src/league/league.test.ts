@@ -303,6 +303,29 @@ describe("finalizer", () => {
     assert.deepEqual((await store.listAudit()).map(a => a.action), ["confirm_week", "reopen_week"]);
   });
 
+  test("rescore: a locked week is recomputed only with a reason, stays locked, logged and audited", async () => {
+    const store = tmpStore();
+    let games = [game("nflverse", { recYds: 88 })];
+    const f = createFinalizer({ final: fakeFinal(() => games), crosswalk: cw, store, now: () => T("2026-10-25T08:00:00Z") }, { autoFinalize: { enabled: false, weekday: 2, hour: 23 } });
+    await f.finalizeWeek(2026, 5);
+    await f.confirmWeek(2026, 5, "commish");
+    games = [game("nflverse", { recYds: 102 })];
+    assert.equal((await f.finalizeWeek(2026, 5)).action, "skipped_locked");
+    await assert.rejects(f.finalizeWeek(2026, 5, { actor: "a", reason: " " }), /reason is required/);
+    // nflverse has since relabelled the WR as a TE: a locked week keeps the position it was scored at.
+    const later = { ...cw, player: (g: string) => (g === "G-WR" ? { ...cw.player(g)!, position: "TE" } : cw.player(g)) };
+    const g = createFinalizer({ final: fakeFinal(() => games), crosswalk: later, store, now: () => T("2026-10-25T08:00:00Z") });
+    const r = await g.finalizeWeek(2026, 5, { actor: "a", reason: "lateral fix" });
+    assert.deepEqual([r.action, r.status], ["rescored", "final"]);
+    const rec = (await store.getWeek(2026, 5))!;
+    assert.deepEqual([rec.status, rec.finalizedBy, rec.final!.players["nflverse:G-WR"]!.points], ["final", "commish", 16]);
+    assert.equal(rec.diffLog.at(-1)!.kind, "correction");
+    assert.equal((await store.listAudit()).at(-1)!.action, "rescore_week");
+    games = [game("nflverse", { home: "ATL", away: "BAL" })];   // the week's game vanished from nflverse: keep what we have
+    assert.equal((await f.finalizeWeek(2026, 5, { actor: "a", reason: "again" })).action, "error");
+    assert.equal((await store.getWeek(2026, 5))!.final!.players["nflverse:G-WR"]!.points, 16);
+  });
+
   test("week never polled live: no fake 'differences', a note instead; deadline from nflverse game dates", async () => {
     const store = tmpStore();
     const now = T("2026-10-01T08:00:00Z");

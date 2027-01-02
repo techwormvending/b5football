@@ -44,6 +44,35 @@ function specialTd(r: Row, scoringTeam: string, pos: string, def: string): { kin
   return { kind: "otherDefST", warn: `unclassified TD: ${r.desc?.slice(0, 120)}` };
 }
 
+/** The play's last fumble was never recovered by anyone: it went out of bounds (e.g. a touchback
+    out of the end zone), or nflverse lists a fumble with no recovery. "Lost", but nobody gets credit. */
+function lastFumbleUnrecovered(r: Row): boolean {
+  if (["1", "2"].some(i => has(r[`fumbled_${i}_team`]) && !has(r[`fumble_recovery_${i}_team`]))) return true;
+  const last = (r.desc ?? "").split(/FUMBLES/).at(-1)!;
+  return /ball out of bounds/i.test(last) && !/recovered by/i.test(last);
+}
+
+/** Play-by-play has room for one lateral, so on a play with two or more the yards in between are lost. */
+export const hasLateralChain = (r: Row) => (r.desc ?? "").split(/lateral to/i).length > 2;
+
+/** Games with a lateral chain take each player's rushing and receiving yards from nflverse's
+    official weekly player stats (same player IDs). Throws when those stats aren't out yet, so a
+    week is never scored with yards known to be missing; the next nightly run tries again. */
+export function applyLateralYards(games: GameData[], rows: Row[], stats: Row[]): void {
+  const chained = new Set(rows.filter(hasLateralChain).map(r => r.game_id));
+  for (const g of games) {
+    if (!chained.has(g.gameId)) continue;
+    const official = new Map(stats.filter(s => s.game_id === g.gameId).map(s => [s.player_id, s]));
+    if (!official.size) throw new Error(`player stats for ${g.gameId} aren't out yet (needed for a play with several laterals)`);
+    for (const b of g.players) {
+      const s = official.get(b.player.id);
+      if (!s) continue;
+      b.rushYds = num(s.rushing_yards);
+      b.recYds = num(s.receiving_yards);
+    }
+  }
+}
+
 /** Build one GameData per game from a week's play-by-play rows. */
 export function gamesFromPbp(rows: Row[]): GameData[] {
   const byGame = new Map<string, Row[]>();
@@ -114,9 +143,10 @@ export function gamesFromPbp(rows: Row[]): GameData[] {
           if (has(firstFumbler) && rec !== firstFumbler) byOpponent++;
         }
       }
-      // Only for recorded chains: a fumble out of the end zone (touchback) is "lost" but nobody recovers it.
+      // Only for recorded chains that end in a recovery: a fumble out of the end zone (touchback) is
+      // "lost" but nobody recovers it, even when an earlier fumble on the play was recovered.
       const recorded = has(r.fumble_recovery_1_team) || has(r.fumble_recovery_2_team);
-      if (yes(r.fumble_lost) && recorded && has(firstFumbler) && byOpponent === 0) {
+      if (yes(r.fumble_lost) && recorded && has(firstFumbler) && byOpponent === 0 && !lastFumbleUnrecovered(r)) {
         const fumbler = team(firstFumbler);
         inc(fumbler === home ? away : home, "fumbleRecoveries");
       }
@@ -164,26 +194,31 @@ export function gamesFromPbp(rows: Row[]): GameData[] {
 const pbpUrl = (season: number) =>
   `https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_${season}.csv.gz`;
 
+const statsUrl = (season: number) =>
+  `https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_${season}.csv.gz`;
+
 /** nflverse provider. Downloads a season's play-by-play once per `maxAgeHours` and caches it. */
 export function nflverseProvider(opts: { cacheDir: string; maxAgeHours?: number; fetchImpl?: typeof fetch }): FinalStatsSource {
   const maxAge = (opts.maxAgeHours ?? 6) * 3600 * 1000;
   const doFetch = opts.fetchImpl ?? fetch;
-  const seasons = new Map<number, Row[]>();
+  const files = new Map<string, Row[]>();
 
-  async function seasonRows(season: number): Promise<Row[]> {
-    const cached = seasons.get(season);
+  const seasonRows = (season: number) => load(`pbp_${season}`, pbpUrl(season));
+
+  async function load(key: string, url: string): Promise<Row[]> {
+    const cached = files.get(key);
     if (cached) return cached;
-    const file = path.join(opts.cacheDir, `pbp_${season}.csv.gz`);
+    const file = path.join(opts.cacheDir, `${key}.csv.gz`);
     const fresh = fs.existsSync(file) && Date.now() - fs.statSync(file).mtimeMs < maxAge;
     if (!fresh) {
-      const res = await doFetch(pbpUrl(season));
-      if (!res.ok) throw new Error(`nflverse pbp ${season}: HTTP ${res.status}`);
+      const res = await doFetch(url);
+      if (!res.ok) throw new Error(`nflverse ${key}: HTTP ${res.status}`);
       fs.mkdirSync(opts.cacheDir, { recursive: true });
       fs.writeFileSync(file + ".tmp", Buffer.from(await res.arrayBuffer()));
       fs.renameSync(file + ".tmp", file);
     }
     const rows = parseCsv(zlib.gunzipSync(fs.readFileSync(file)).toString("utf8"));
-    seasons.set(season, rows);
+    files.set(key, rows);
     return rows;
   }
 
@@ -191,7 +226,9 @@ export function nflverseProvider(opts: { cacheDir: string; maxAgeHours?: number;
     name: PROVIDER,
     async week(season, week) {
       const rows = (await seasonRows(season)).filter(r => r.season_type === "REG" && num(r.week) === week);
-      return gamesFromPbp(rows);
+      const games = gamesFromPbp(rows);
+      if (rows.some(hasLateralChain)) applyLateralYards(games, rows, await load(`stats_player_week_${season}`, statsUrl(season)));
+      return games;
     }
   };
 }

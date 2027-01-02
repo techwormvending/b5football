@@ -4,7 +4,7 @@
 
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
-import { gamesFromPbp } from "./nflverse.ts";
+import { applyLateralYards, gamesFromPbp } from "./nflverse.ts";
 import { gameStatLines } from "./statlines.ts";
 
 type Row = Record<string, string>;
@@ -109,6 +109,30 @@ describe("gamesFromPbp", () => {
   test("fumble out of the end zone (touchback) is lost but not a recovery", () => {
     const [g] = gamesFromPbp([play({ play_type: "pass", posteam: "LA", defteam: "PHI", fumble_lost: "1", fumbled_1_team: "LA" })]);
     assert.equal(g!.teams.PHI!.fumbleRecoveries, undefined);
+  });
+
+  test("own recovery, then a fumble out of the end zone: no recovery for the defense (2026 wk 8 ATL@TB)", () => {
+    const row = { play_type: "run", posteam: "LA", defteam: "PHI", fumble_lost: "1", fumbled_1_team: "LA", fumble_recovery_1_team: "LA", fumbled_2_team: "LA" };
+    assert.equal(gamesFromPbp([play(row)])[0]!.teams.PHI!.fumbleRecoveries, undefined);
+    // The same in a longer chain, where both slots hold own recoveries and only the text shows the end.
+    const long = { ...row, fumble_recovery_2_team: "LA" };
+    assert.equal(gamesFromPbp([play({ ...long, desc: "FUMBLES, recovered by LA-1-A. FUMBLES, recovered by LA-2-B. FUMBLES (3-C), ball out of bounds in End Zone, Touchback." })])[0]!.teams.PHI!.fumbleRecoveries, undefined);
+    assert.equal(gamesFromPbp([play({ ...long, desc: "FUMBLES, recovered by LA-1-A. FUMBLES, recovered by LA-2-B. FUMBLES (3-C), RECOVERED by PHI-3-C at LA 23." })])[0]!.teams.PHI!.fumbleRecoveries, 1);
+  });
+
+  test("several laterals on one play: yards come from the official player stats (2026 wk 12 CHI@DET)", () => {
+    const rows = [play({ play_type: "pass", posteam: "PHI", defteam: "LA", complete_pass: "1", passing_yards: "26", receiving_yards: "9",
+      receiver_player_id: "WR1", receiver_player_name: "A", lateral_receiver_player_id: "RB1", lateral_receiver_player_name: "G", lateral_receiving_yards: "11",
+      desc: "pass to A for 9 yards. Lateral to W for 9 yards. Lateral to G for 11 yards." }),
+      play({ play_type: "pass", posteam: "PHI", defteam: "LA", complete_pass: "1", passing_yards: "5", receiving_yards: "5", receiver_player_id: "WR2", receiver_player_name: "W", desc: "pass to W" })];
+    const games = gamesFromPbp(rows), id = games[0]!.gameId;
+    const rec = (p: string) => games[0]!.players.find(b => b.player.id === p)!.recYds;
+    assert.equal(rec("WR2"), 5, "play-by-play alone misses the middle lateral");
+    assert.throws(() => applyLateralYards(games, rows, []), /aren't out yet/);
+    applyLateralYards(games, rows, [{ game_id: id, player_id: "WR2", receiving_yards: "14", rushing_yards: "0" }, { game_id: id, player_id: "RB1", receiving_yards: "5", rushing_yards: "0" }]);
+    assert.equal(rec("WR2"), 14); assert.equal(rec("RB1"), 5); assert.equal(rec("WR1"), 9);
+    const single = [play({ desc: "pass. Lateral to W for 9 yards." })];
+    applyLateralYards(gamesFromPbp(single), single, []);   // one lateral: play-by-play is complete, no stats needed
   });
 
   test("two-point conversions don't add yards; defensive two-point and safeties", () => {
