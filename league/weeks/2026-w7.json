@@ -21,14 +21,29 @@
    "kind": "live_vs_final",
    "entries": [],
    "note": "no live numbers were recorded for DAL@PHI"
+  },
+  {
+   "at": "2027-01-02T03:17:48.007Z",
+   "kind": "correction",
+   "entries": [
+    {
+     "key": "nflverse:00-0040705",
+     "name": "Chimere Dike",
+     "position": "WR",
+     "gameKey": "CLE@TEN",
+     "from": null,
+     "to": 0,
+     "changes": {}
+    }
+   ]
   }
  ],
- "updatedAt": "2026-10-28T16:00:01.662Z",
+ "updatedAt": "2027-01-02T03:17:48.007Z",
  "final": {
   "season": 2026,
   "week": 7,
   "source": "final",
-  "computedAt": "2026-10-28T16:00:01.662Z",
+  "computedAt": "2027-01-02T03:17:48.007Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -675,6 +690,15 @@
      "recYds": 4,
      "receptions": 1
     }
+   },
+   "nflverse:00-0040705": {
+    "key": "nflverse:00-0040705",
+    "name": "Chimere Dike",
+    "position": "WR",
+    "team": "TEN",
+    "gameKey": "CLE@TEN",
+    "points": 0,
+    "stats": {}
    },
    "nflverse:00-0035192": {
     "key": "nflverse:00-0035192",

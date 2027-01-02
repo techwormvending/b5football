@@ -21,14 +21,34 @@
    "kind": "live_vs_final",
    "entries": [],
    "note": "no live numbers were recorded for CHI@SEA"
+  },
+  {
+   "at": "2027-01-02T03:17:48.047Z",
+   "kind": "correction",
+   "entries": [
+    {
+     "key": "DEF:ATL",
+     "name": "ATL defense",
+     "position": "DEF",
+     "gameKey": "ATL@TB",
+     "from": 3,
+     "to": 1,
+     "changes": {
+      "fumbleRecoveries": [
+       1,
+       null
+      ]
+     }
+    }
+   ]
   }
  ],
- "updatedAt": "2026-11-04T17:14:01.877Z",
+ "updatedAt": "2027-01-02T03:17:48.047Z",
  "final": {
   "season": 2026,
   "week": 8,
   "source": "final",
-  "computedAt": "2026-11-04T17:14:01.877Z",
+  "computedAt": "2027-01-02T03:17:48.047Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -4015,14 +4035,13 @@
    "ATL": {
     "team": "ATL",
     "gameKey": "ATL@TB",
-    "points": 3,
+    "points": 1,
     "stats": {
      "opponentPoints": 16,
      "offensiveTdsAllowed": 1,
      "passYdsAllowed": -2,
      "rushYdsAllowed": 324,
-     "sacks": 1,
-     "fumbleRecoveries": 1
+     "sacks": 1
     }
    },
    "BUF": {

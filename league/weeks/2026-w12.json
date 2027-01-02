@@ -27,14 +27,62 @@
    "kind": "live_vs_final",
    "entries": [],
    "note": "no live numbers were recorded for ATL@MIN, BAL@HOU, CAR@TB, LV@CLE, NE@LAC, NO@CIN, NYG@IND, NYJ@MIA, SEA@SF, TEN@JAX, WAS@ARI"
+  },
+  {
+   "at": "2027-01-02T03:17:48.664Z",
+   "kind": "correction",
+   "entries": [
+    {
+     "key": "nflverse:00-0037240",
+     "name": "Jameson Williams",
+     "position": "WR",
+     "gameKey": "CHI@DET",
+     "from": 5,
+     "to": 7,
+     "changes": {
+      "recYds": [
+       59,
+       68
+      ]
+     }
+    },
+    {
+     "key": "nflverse:00-0039139",
+     "name": "Jahmyr Gibbs",
+     "position": "RB",
+     "gameKey": "CHI@DET",
+     "from": 46.5,
+     "to": 46.5,
+     "changes": {
+      "recYds": [
+       53,
+       47
+      ]
+     }
+    },
+    {
+     "key": "nflverse:00-0033106",
+     "name": "Jared Goff",
+     "position": "QB",
+     "gameKey": "CHI@DET",
+     "from": 14,
+     "to": 14,
+     "changes": {
+      "recYds": [
+       null,
+       3
+      ]
+     }
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-02T06:53:25.407Z",
+ "updatedAt": "2027-01-02T03:17:48.664Z",
  "final": {
   "season": 2026,
   "week": 12,
   "source": "final",
-  "computedAt": "2026-12-02T06:53:25.407Z",
+  "computedAt": "2027-01-02T03:17:48.664Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -1001,7 +1049,7 @@
     "points": 46.5,
     "stats": {
      "rushYds": 205,
-     "recYds": 53,
+     "recYds": 47,
      "receptions": 5,
      "rushTdLengths": [
       1,
@@ -1020,6 +1068,7 @@
     "stats": {
      "passYds": 313,
      "rushYds": 10,
+     "recYds": 3,
      "interceptionsThrown": 1,
      "passTdLengths": [
       11
@@ -1044,10 +1093,10 @@
     "position": "WR",
     "team": "DET",
     "gameKey": "CHI@DET",
-    "points": 5,
+    "points": 7,
     "stats": {
      "rushYds": 12,
-     "recYds": 59,
+     "recYds": 68,
      "receptions": 6
     }
    },

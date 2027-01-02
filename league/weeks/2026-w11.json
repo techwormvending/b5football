@@ -23,12 +23,12 @@
    "note": "no live numbers were recorded for CIN@WAS"
   }
  ],
- "updatedAt": "2026-11-25T19:14:24.500Z",
+ "updatedAt": "2027-01-02T03:17:48.622Z",
  "final": {
   "season": 2026,
   "week": 11,
   "source": "final",
-  "computedAt": "2026-11-25T19:14:24.500Z",
+  "computedAt": "2027-01-02T03:17:48.622Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -1421,6 +1421,18 @@
      ]
     }
    },
+   "nflverse:00-0041042": {
+    "key": "nflverse:00-0041042",
+    "name": "Malachi Fields",
+    "position": "WR",
+    "team": "NYG",
+    "gameKey": "JAX@NYG",
+    "points": 2,
+    "stats": {
+     "recYds": 25,
+     "receptions": 2
+    }
+   },
    "nflverse:00-0039337": {
     "key": "nflverse:00-0039337",
     "name": "Malik Nabers",
@@ -1497,18 +1509,6 @@
     "gameKey": "JAX@NYG",
     "points": 0,
     "stats": {}
-   },
-   "nflverse:00-0041042": {
-    "key": "nflverse:00-0041042",
-    "name": "Malachi Fields",
-    "position": "WR",
-    "team": "NYG",
-    "gameKey": "JAX@NYG",
-    "points": 2,
-    "stats": {
-     "recYds": 25,
-     "receptions": 2
-    }
    },
    "nflverse:00-0031484": {
     "key": "nflverse:00-0031484",

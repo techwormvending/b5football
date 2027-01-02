@@ -69,14 +69,29 @@
      }
     }
    ]
+  },
+  {
+   "at": "2027-01-02T03:17:48.087Z",
+   "kind": "correction",
+   "entries": [
+    {
+     "key": "nflverse:00-0031484",
+     "name": "Chris Manhertz",
+     "position": "TE",
+     "gameKey": "NYG@PHI",
+     "from": null,
+     "to": 0,
+     "changes": {}
+    }
+   ]
   }
  ],
- "updatedAt": "2026-11-11T17:06:13.649Z",
+ "updatedAt": "2027-01-02T03:17:48.087Z",
  "final": {
   "season": 2026,
   "week": 9,
   "source": "final",
-  "computedAt": "2026-11-11T17:06:13.649Z",
+  "computedAt": "2027-01-02T03:17:48.087Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -1074,7 +1089,7 @@
    },
    "nflverse:00-0039373": {
     "key": "nflverse:00-0039373",
-    "name": "Audric Estimé",
+    "name": "Audric Estime",
     "position": "RB",
     "team": "NO",
     "gameKey": "CLE@NO",
@@ -3699,6 +3714,15 @@
      "recYds": 54,
      "receptions": 3
     }
+   },
+   "nflverse:00-0031484": {
+    "key": "nflverse:00-0031484",
+    "name": "Chris Manhertz",
+    "position": "TE",
+    "team": "NYG",
+    "gameKey": "NYG@PHI",
+    "points": 0,
+    "stats": {}
    },
    "nflverse:00-0041042": {
     "key": "nflverse:00-0041042",

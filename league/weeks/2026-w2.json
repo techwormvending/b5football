@@ -11,12 +11,12 @@
    "note": "no live numbers were recorded for CAR@ATL, CIN@HOU, CLE@TB, DET@BUF, GB@NYJ, IND@KC, JAX@DEN, LV@LAC, MIA@SF, MIN@CHI, NO@BAL, NYG@LAR, PHI@TEN, PIT@NE, SEA@ARI, WAS@DAL"
   }
  ],
- "updatedAt": "2026-10-15T16:35:49.489Z",
+ "updatedAt": "2027-01-02T03:17:47.803Z",
  "final": {
   "season": 2026,
   "week": 2,
   "source": "final",
-  "computedAt": "2026-10-15T16:35:49.489Z",
+  "computedAt": "2027-01-02T03:17:47.803Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -1902,6 +1902,18 @@
      "rushYds": 13
     }
    },
+   "nflverse:00-0039893": {
+    "key": "nflverse:00-0039893",
+    "name": "Brian Thomas Jr.",
+    "position": "WR",
+    "team": "JAX",
+    "gameKey": "JAX@DEN",
+    "points": 2.5,
+    "stats": {
+     "recYds": 40,
+     "receptions": 3
+    }
+   },
    "nflverse:00-0036613": {
     "key": "nflverse:00-0036613",
     "name": "Jaylen Waddle",
@@ -1941,18 +1953,6 @@
      "rushYds": 1,
      "recYds": 28,
      "receptions": 2
-    }
-   },
-   "nflverse:00-0039893": {
-    "key": "nflverse:00-0039893",
-    "name": "Brian Thomas Jr.",
-    "position": "WR",
-    "team": "JAX",
-    "gameKey": "JAX@DEN",
-    "points": 2.5,
-    "stats": {
-     "recYds": 40,
-     "receptions": 3
     }
    },
    "nflverse:00-0038783": {

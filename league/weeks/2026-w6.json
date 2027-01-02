@@ -23,12 +23,12 @@
    "note": "no live numbers were recorded for WAS@SF"
   }
  ],
- "updatedAt": "2026-10-21T04:37:20.245Z",
+ "updatedAt": "2027-01-02T03:17:47.968Z",
  "final": {
   "season": 2026,
   "week": 6,
   "source": "final",
-  "computedAt": "2026-10-21T04:37:20.245Z",
+  "computedAt": "2027-01-02T03:17:47.968Z",
   "delayed": false,
   "errors": [],
   "games": [
@@ -548,7 +548,7 @@
    },
    "nflverse:00-0039373": {
     "key": "nflverse:00-0039373",
-    "name": "Audric Estimé",
+    "name": "Audric Estime",
     "position": "RB",
     "team": "CLE",
     "gameKey": "BAL@CLE",
